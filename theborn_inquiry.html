@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="더본코리아의 전문 창업 컨설턴트가 브랜드 선택부터 상권 분석, 가맹 개설까지 친절하게 안내해 드립니다.">
+    <title>THEBORN KOREA - 창업 문의</title>
+    <link rel="icon" type="image/png" href="assets/logos/theborn_favicon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            DEFAULT: '#e41e25',
+                            hover: '#c3171f',
+                            dark: '#9f1218',
+                            light: '#fef2f2',
+                            soft: '#fee2e2'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Pretendard', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'Roboto', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { scroll-behavior: smooth; }
+        .sub-hero {
+            background: linear-gradient(135deg, #ffffff 0%, #fef2f2 55%, #ffffff 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html, body { scroll-behavior: auto; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased overflow-x-hidden">
+
+    <!-- Header -->
+    <header class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-200/80 shadow-sm">
+        <div class="h-1 w-full bg-brand"></div>
+        <div class="max-w-7xl mx-auto px-6 h-[76px] flex items-center justify-between">
+            <a href="theborn_korea_rebranding.html" class="flex items-center">
+                <img src="assets/logos/theborn_logo.png" alt="더본코리아 THEBORN KOREA" class="h-8 md:h-9 w-auto object-contain">
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-gray-600" aria-label="주요 메뉴">
+                <a href="theborn_korea_rebranding.html" class="hover:text-brand transition-colors py-1">홈</a>
+                <a href="theborn_history.html" class="hover:text-brand transition-colors py-1">발자취</a>
+                <a href="theborn_brands.html" class="hover:text-brand transition-colors py-1">대표 브랜드</a>
+                <a href="theborn_store.html" class="hover:text-brand transition-colors py-1">매장찾기</a>
+                <a href="theborn_event.html" class="hover:text-brand transition-colors py-1 inline-flex items-center gap-1.5">이벤트<span class="px-1.5 py-0.5 text-[10px] font-extrabold bg-brand text-white rounded-full leading-none">HOT</span></a>
+            </nav>
+            <div class="flex items-center gap-3">
+                <a href="theborn_inquiry.html" class="bg-brand text-white px-5 py-2.5 rounded-full text-sm font-bold hover:bg-brand-hover transition-all shadow-md shadow-brand/25 ring-2 ring-brand/30 ring-offset-2" aria-current="page">
+                    창업 문의
+                </a>
+                <button id="mobile-menu-btn" type="button" class="md:hidden p-2 rounded-lg text-gray-700 hover:bg-brand-light hover:text-brand transition-colors" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobile-menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 shadow-lg">
+            <nav class="px-6 py-4 space-y-1.5 text-sm font-semibold" aria-label="모바일 메뉴">
+                <a href="theborn_korea_rebranding.html" class="block px-4 py-2.5 rounded-xl text-gray-700 hover:bg-gray-50 hover:text-brand transition-colors">홈</a>
+                <a href="theborn_history.html" class="block px-4 py-2.5 rounded-xl text-gray-700 hover:bg-gray-50 hover:text-brand transition-colors">발자취</a>
+                <a href="theborn_brands.html" class="block px-4 py-2.5 rounded-xl text-gray-700 hover:bg-gray-50 hover:text-brand transition-colors">대표 브랜드</a>
+                <a href="theborn_store.html" class="block px-4 py-2.5 rounded-xl text-gray-700 hover:bg-gray-50 hover:text-brand transition-colors">매장찾기</a>
+                <a href="theborn_event.html" class="block px-4 py-2.5 rounded-xl text-brand hover:bg-brand-light transition-colors font-bold">할인 주문 이벤트 (HOT)</a>
+                <a href="theborn_inquiry.html" class="block px-4 py-2.5 rounded-xl bg-brand-light text-brand font-bold">창업 문의</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sub Hero Section -->
+    <section class="sub-hero pt-36 pb-20 flex items-center justify-center border-b border-red-100">
+        <div class="absolute -top-20 right-10 w-80 h-80 bg-brand/10 blur-3xl rounded-full pointer-events-none"></div>
+        <div class="absolute -bottom-20 left-10 w-80 h-80 bg-brand/10 blur-3xl rounded-full pointer-events-none"></div>
+        <img src="assets/vector/hero_wave_ribbon.svg" alt="" aria-hidden="true" class="absolute bottom-0 inset-x-0 w-full h-24 md:h-32 object-cover pointer-events-none select-none z-0">
+
+        <div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand/10 border border-brand/20 text-brand font-bold tracking-wider text-xs mb-5 uppercase">
+                Franchise Inquiry
+            </span>
+            <h1 class="text-4xl md:text-5xl font-black text-gray-900 leading-tight mb-6 tracking-tight">
+                온라인 <span class="text-brand">창업 상담</span> 신청
+            </h1>
+            <p class="text-lg text-gray-600 font-normal leading-relaxed max-w-2xl mx-auto">
+                더본코리아의 전문 창업 컨설턴트가 예비 점주님의 성공적인 창업을 위해 상세하고 친절하게 안내해 드립니다.
+            </p>
+        </div>
+    </section>
+
+    <!-- Inquiry Form Section -->
+    <section class="py-16 max-w-3xl mx-auto px-6">
+        <!-- 가맹 개설 절차 안내 바 -->
+        <div class="mb-8 bg-white rounded-2xl border border-red-100 p-5 shadow-sm">
+            <p class="text-xs font-extrabold text-brand uppercase tracking-wider mb-3">Franchise Process</p>
+            <div class="flex flex-wrap items-center justify-between gap-3 text-xs font-semibold text-gray-700">
+                <div class="flex items-center gap-2">
+                    <span class="w-6 h-6 rounded-full bg-brand text-white flex items-center justify-center font-bold text-[11px]">01</span>
+                    <span>온라인 접수</span>
+                </div>
+                <span class="text-red-200 hidden sm:inline">&rarr;</span>
+                <div class="flex items-center gap-2">
+                    <span class="w-6 h-6 rounded-full bg-brand-light text-brand border border-brand/25 flex items-center justify-center font-bold text-[11px]">02</span>
+                    <span>전문 상담</span>
+                </div>
+                <span class="text-red-200 hidden sm:inline">&rarr;</span>
+                <div class="flex items-center gap-2">
+                    <span class="w-6 h-6 rounded-full bg-brand-light text-brand border border-brand/25 flex items-center justify-center font-bold text-[11px]">03</span>
+                    <span>상권 분석</span>
+                </div>
+                <span class="text-red-200 hidden sm:inline">&rarr;</span>
+                <div class="flex items-center gap-2">
+                    <span class="w-6 h-6 rounded-full bg-brand-light text-brand border border-brand/25 flex items-center justify-center font-bold text-[11px]">04</span>
+                    <span>계약 및 교육</span>
+                </div>
+                <span class="text-red-200 hidden sm:inline">&rarr;</span>
+                <div class="flex items-center gap-2">
+                    <span class="w-6 h-6 rounded-full bg-brand-light text-brand border border-brand/25 flex items-center justify-center font-bold text-[11px]">05</span>
+                    <span>매장 오픈</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-xl shadow-brand/5 border border-gray-200/80 border-t-4 border-t-brand p-8 md:p-12">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-8 border-b border-gray-100 pb-4">
+                <h2 class="text-2xl font-bold text-gray-900">상담 신청서 작성</h2>
+                <span class="text-xs font-semibold text-gray-500"><span class="text-brand">*</span> 표시는 필수 입력 항목입니다</span>
+            </div>
+
+            <form id="inquiry-form" class="space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="inquiry-brand" class="block text-sm font-bold text-gray-700 mb-2">희망 브랜드 <span class="text-brand">*</span></label>
+                        <select id="inquiry-brand" required class="w-full bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-2 focus:ring-brand/20 focus:border-brand block p-3.5 outline-none transition">
+                            <option value="">브랜드를 선택하세요</option>
+                            <option value="빽다방">빽다방</option>
+                            <option value="홍콩반점0410">홍콩반점0410</option>
+                            <option value="역전우동0410">역전우동0410</option>
+                            <option value="롤링파스타">롤링파스타</option>
+                            <option value="한신포차">한신포차</option>
+                            <option value="연돈볼카츠">연돈볼카츠</option>
+                            <option value="백스비어">백스비어</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="inquiry-region" class="block text-sm font-bold text-gray-700 mb-2">창업 희망 지역 <span class="text-brand">*</span></label>
+                        <select id="inquiry-region" required class="w-full bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-2 focus:ring-brand/20 focus:border-brand block p-3.5 outline-none transition">
+                            <option value="">지역을 선택하세요</option>
+                            <option value="서울">서울특별시</option>
+                            <option value="경기">경기도</option>
+                            <option value="인천">인천광역시</option>
+                            <option value="기타">기타 지역</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="inquiry-name" class="block text-sm font-bold text-gray-700 mb-2">성함 <span class="text-brand">*</span></label>
+                        <input id="inquiry-name" type="text" required placeholder="홍길동" class="w-full bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-2 focus:ring-brand/20 focus:border-brand block p-3.5 outline-none transition">
+                    </div>
+                    <div>
+                        <label for="inquiry-phone" class="block text-sm font-bold text-gray-700 mb-2">연락처 <span class="text-brand">*</span></label>
+                        <input id="inquiry-phone" type="tel" required maxlength="13" placeholder="010-0000-0000" class="w-full bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-2 focus:ring-brand/20 focus:border-brand block p-3.5 outline-none transition">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="inquiry-message" class="block text-sm font-bold text-gray-700 mb-2">문의 내용</label>
+                    <textarea id="inquiry-message" rows="5" placeholder="점포 보유 여부, 예상 창업 비용 등 궁금하신 사항을 자유롭게 적어주세요." class="w-full bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-2 focus:ring-brand/20 focus:border-brand block p-3.5 outline-none transition"></textarea>
+                </div>
+
+                <div class="pt-2">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div class="flex items-center gap-2">
+                            <input type="checkbox" id="privacy-agree" required class="w-4 h-4 accent-brand rounded">
+                            <label for="privacy-agree" class="text-sm text-gray-600">가맹 상담을 위한 개인정보 수집 및 이용에 동의합니다. (필수)</label>
+                        </div>
+                        <button type="button" id="privacy-toggle-btn" class="text-xs font-bold text-brand hover:underline" aria-expanded="false" aria-controls="privacy-detail">
+                            전문 보기
+                        </button>
+                    </div>
+                    <div id="privacy-detail" class="hidden mt-3 p-4 rounded-xl bg-gray-50 border border-gray-200 text-xs text-gray-600 leading-relaxed space-y-1">
+                        <p class="font-bold text-gray-800">[개인정보 수집 및 이용 안내]</p>
+                        <p>• 수집 항목: 희망 브랜드, 창업 희망 지역, 성함, 연락처, 문의 내용</p>
+                        <p>• 이용 목적: 가맹 상담 접수, 담당 컨설턴트 배정 및 상담 진행</p>
+                        <p>• 보유 기간: 상담 완료 후 1년간 보관 후 지체 없이 파기 (관계 법령에 따름)</p>
+                    </div>
+                </div>
+
+                <div class="pt-4 flex gap-4">
+                    <a href="theborn_brands.html" class="w-1/3 text-center py-4 bg-gray-100 text-gray-700 rounded-lg font-bold hover:bg-gray-200 transition-colors">
+                        브랜드 다시보기
+                    </a>
+                    <button type="submit" class="w-2/3 py-4 bg-brand text-white rounded-lg font-bold hover:bg-brand-hover shadow-lg shadow-brand/25 transition-colors">
+                        창업 상담 신청하기
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- 상담 접수 완료 모달 -->
+    <div id="inquiry-success-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-gray-900/50 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="success-modal-title">
+        <div class="bg-white rounded-3xl max-w-md w-full overflow-hidden shadow-2xl border border-red-100 text-center">
+            <div class="h-1.5 bg-brand w-full"></div>
+            <div class="p-8">
+                <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-brand-light text-brand flex items-center justify-center">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                </div>
+                <span class="inline-block px-3 py-1 rounded-full bg-brand-light text-brand text-xs font-bold mb-3">접수 완료</span>
+                <h3 id="success-modal-title" class="text-2xl font-black text-gray-900 mb-3">상담 신청이 접수되었습니다</h3>
+                <p id="success-modal-message" class="text-sm text-gray-600 leading-relaxed mb-7"></p>
+                <div class="flex gap-3">
+                    <a href="theborn_brands.html" class="flex-1 py-3 bg-gray-100 text-gray-800 rounded-xl text-sm font-bold hover:bg-gray-200 transition">대표 브랜드 보기</a>
+                    <button id="success-modal-close" type="button" class="flex-1 py-3 bg-brand text-white rounded-xl text-sm font-bold hover:bg-brand-hover transition shadow-md shadow-brand/25">확인</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 text-gray-600 py-16 border-t-4 border-brand mt-10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-12">
+                <div class="md:col-span-2">
+                    <img src="assets/logos/theborn_logo.png" alt="더본코리아 THEBORN KOREA" class="h-8 w-auto object-contain mb-4">
+                    <p class="text-sm text-gray-500 mb-6 max-w-md leading-relaxed">
+                        (주)더본코리아 | 대표이사: 백종원 | 사업자등록번호: 211-86-00870<br>
+                        서울특별시 강남구 봉은사로 1길 39, 5~6층(논현동, 유성빌딩)
+                    </p>
+                    <p class="text-sm font-bold text-gray-900 mb-1.5">
+                        <span class="inline-block text-xs font-extrabold text-brand bg-brand-light px-2 py-0.5 rounded mr-2">본사 및 가맹상담</span>02-549-3864
+                    </p>
+                    <p class="text-sm font-bold text-gray-900">
+                        <span class="inline-block text-xs font-extrabold text-brand bg-brand-light px-2 py-0.5 rounded mr-2">고객센터</span>1544-2360
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-gray-900 font-bold mb-4">바로가기</h3>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="theborn_korea_rebranding.html" class="hover:text-brand transition-colors">홈</a></li>
+                        <li><a href="theborn_history.html" class="hover:text-brand transition-colors">더본코리아 발자취</a></li>
+                        <li><a href="theborn_brands.html" class="hover:text-brand transition-colors">대표 브랜드 소개</a></li>
+                        <li><a href="theborn_store.html" class="hover:text-brand transition-colors">전국 매장찾기</a></li>
+                        <li><a href="theborn_event.html" class="hover:text-brand transition-colors">할인 주문 이벤트</a></li>
+                        <li><a href="theborn_inquiry.html" class="text-brand font-bold">창업 문의</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 pt-8 text-xs text-gray-500 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+                <p>© THEBORN KOREA INC. ALL RIGHTS RESERVED.</p>
+                <p class="text-brand font-semibold">Global Food Service Leader</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const menuBtn = document.getElementById("mobile-menu-btn");
+            const mobileMenu = document.getElementById("mobile-menu");
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener("click", () => {
+                    const isHidden = mobileMenu.classList.toggle("hidden");
+                    menuBtn.setAttribute("aria-expanded", String(!isHidden));
+                });
+            }
+
+            // URL 파라미터 (?brand=...) 자동 선택
+            const params = new URLSearchParams(window.location.search);
+            const brandParam = params.get("brand");
+            const brandSelect = document.getElementById("inquiry-brand");
+            if (brandParam && Array.from(brandSelect.options).some((opt) => opt.value === brandParam)) {
+                brandSelect.value = brandParam;
+            }
+
+            // 연락처 자동 하이픈 포맷팅
+            const phoneInput = document.getElementById("inquiry-phone");
+            phoneInput.addEventListener("input", (e) => {
+                const digits = e.target.value.replace(/\D/g, "").slice(0, 11);
+                if (digits.length < 4) {
+                    e.target.value = digits;
+                } else if (digits.length < 8) {
+                    e.target.value = `${digits.slice(0, 3)}-${digits.slice(3)}`;
+                } else {
+                    e.target.value = `${digits.slice(0, 3)}-${digits.slice(3, 7)}-${digits.slice(7)}`;
+                }
+            });
+
+            // 개인정보 약관 토글
+            const privacyBtn = document.getElementById("privacy-toggle-btn");
+            const privacyDetail = document.getElementById("privacy-detail");
+            privacyBtn.addEventListener("click", () => {
+                const isHidden = privacyDetail.classList.toggle("hidden");
+                privacyBtn.setAttribute("aria-expanded", String(!isHidden));
+                privacyBtn.textContent = isHidden ? "전문 보기" : "접기";
+            });
+
+            // 상담 접수 모달
+            const form = document.getElementById("inquiry-form");
+            const modal = document.getElementById("inquiry-success-modal");
+            const modalMsg = document.getElementById("success-modal-message");
+            const modalClose = document.getElementById("success-modal-close");
+
+            function closeSuccessModal() {
+                modal.classList.add("hidden");
+            }
+
+            form.addEventListener("submit", function(e) {
+                e.preventDefault();
+                const applicantName = document.getElementById("inquiry-name").value.trim() || "예비 점주";
+                const selectedBrand = brandSelect.value || "더본코리아";
+                modalMsg.textContent = `${applicantName}님의 [${selectedBrand}] 창업 상담 신청이 정상적으로 접수되었습니다. 담당 컨설턴트가 확인 후 빠르게 연락드리겠습니다.`;
+                modal.classList.remove("hidden");
+                this.reset();
+            });
+
+            modalClose.addEventListener("click", closeSuccessModal);
+            modal.addEventListener("click", (e) => {
+                if (e.target === modal) closeSuccessModal();
+            });
+            document.addEventListener("keydown", (e) => {
+                if (e.key === "Escape" && !modal.classList.contains("hidden")) closeSuccessModal();
+            });
+        });
+    </script>
+</body>
+</html>

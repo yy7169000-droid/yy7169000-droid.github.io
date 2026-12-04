@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="1993년 설립 이래 합리적인 가격과 진심 어린 맛으로 대한민국을 넘어 세계인이 사랑하는 한식 문화를 선도하는 글로벌 외식 기업 더본코리아입니다.">
+    <title>THEBORN KOREA - 글로벌 외식 문화 기업</title>
+    <link rel="icon" type="image/png" href="assets/logos/theborn_favicon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            DEFAULT: '#e41e25',
+                            hover: '#c3171f',
+                            dark: '#9f1218',
+                            light: '#fef2f2',
+                            soft: '#fee2e2'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Pretendard', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'Roboto', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { scroll-behavior: smooth; }
+        .hero-bg {
+            background-color: #ffffff;
+            background-image:
+                radial-gradient(rgba(228, 30, 37, 0.08) 1px, transparent 1px),
+                linear-gradient(135deg, #ffffff 0%, #fef2f2 55%, #ffffff 100%);
+            background-size: 24px 24px, 100% 100%;
+            position: relative;
+            overflow: hidden;
+        }
+        .reveal-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html, body { scroll-behavior: auto; }
+            .reveal-section {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900 antialiased overflow-x-hidden break-keep">
+
+    <!-- Header -->
+    <header class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-200/80 shadow-sm">
+        <div class="h-1 w-full bg-brand"></div>
+        <div class="max-w-7xl mx-auto px-6 h-[76px] flex items-center justify-between">
+            <a href="theborn_korea_rebranding.html" class="flex items-center">
+                <img src="assets/logos/theborn_logo.png" alt="더본코리아 THEBORN KOREA" class="h-8 md:h-9 w-auto object-contain">
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-gray-600" aria-label="주요 메뉴">
+                <a href="theborn_korea_rebranding.html" class="text-brand font-extrabold relative py-1 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:bg-brand after:rounded-full" aria-current="page">홈</a>
+                <a href="theborn_history.html" class="hover:text-brand transition-colors py-1">발자취</a>
+                <a href="theborn_brands.html" class="hover:text-brand transition-colors py-1">대표 브랜드</a>
+                <a href="theborn_store.html" class="hover:text-brand transition-colors py-1">매장찾기</a>
+                <a href="theborn_event.html" class="hover:text-brand transition-colors py-1 inline-flex items-center gap-1.5">이벤트<span class="px-1.5 py-0.5 text-[10px] font-extrabold bg-brand text-white rounded-full leading-none">HOT</span></a>
+            </nav>
+            <div class="flex items-center gap-3">
+                <a href="theborn_inquiry.html" class="bg-brand text-white px-5 py-2.5 rounded-full text-sm font-bold hover:bg-brand-hover transition-all shadow-md shadow-brand/25">
+                    창업 문의
+                </a>
+                <button id="mobile-menu-btn" type="button" class="md:hidden p-2 rounded-lg text-gray-700 hover:bg-brand-light hover:text-brand transition-colors" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobile-menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 shadow-lg">
+            <nav class="px-6 py-4 space-y-1.5 text-sm font-semibold" aria-label="모바일 메뉴">
+                <a href="theborn_korea_rebranding.html" class="block px-4 py-2.5 rounded-xl bg-brand-light text-brand font-bold">홈</a>
+                <a href="theborn_history.html" class="block px-4 py-2.5 rounded-xl text-gray-700 hover:bg-gray-50 hover:text-brand transition-colors">발자취</a>
+                <a href="theborn_brands.html" class="block px-4 py-2.5 rounded-xl text-gray-700 hover:bg-gray-50 hover:text-brand transition-colors">대표 브랜드</a>
+                <a href="theborn_store.html" class="block px-4 py-2.5 rounded-xl text-gray-700 hover:bg-gray-50 hover:text-brand transition-colors">매장찾기</a>
+                <a href="theborn_event.html" class="block px-4 py-2.5 rounded-xl text-brand hover:bg-brand-light transition-colors font-bold">할인 주문 이벤트 (HOT)</a>
+                <a href="theborn_inquiry.html" class="block px-4 py-2.5 rounded-xl text-brand hover:bg-brand-light transition-colors font-bold">창업 문의</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-screen flex items-center justify-center pt-20 border-b border-red-100">
+        <video id="hero-bg-video" autoplay muted loop playsinline poster="assets/video/hero_cooking_poster.jpg" class="absolute inset-0 w-full h-full object-cover z-0">
+            <source src="assets/video/hero_cooking_loop.mp4" type="video/mp4">
+        </video>
+        <div class="absolute inset-0 bg-gradient-to-b from-black/20 via-black/10 to-black/30 z-[1] pointer-events-none"></div>
+        <img src="assets/vector/hero_wave_ribbon.svg" alt="" aria-hidden="true" class="absolute bottom-0 inset-x-0 w-full h-28 md:h-36 object-cover pointer-events-none select-none z-[2]">
+
+        <div class="relative z-10 w-full max-w-5xl mx-auto px-6 py-12">
+            <div class="bg-white/90 backdrop-blur-md border border-white/80 border-t-4 border-t-brand rounded-3xl px-6 py-9 sm:px-10 md:px-14 md:py-12 shadow-2xl text-center">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand/10 border border-brand/20 text-brand font-bold tracking-wider text-xs uppercase mb-6">
+                    <span class="w-2 h-2 rounded-full bg-brand"></span>
+                    Global Food Service Leader
+                </span>
+                <h1 class="text-3xl/[1.35] sm:text-4xl/[1.35] md:text-[46px]/[1.35] lg:text-[52px]/[1.35] font-black text-gray-900 mb-7 tracking-[-0.025em] break-keep">
+                    <span class="block">합리적인 가격과 진심 어린 맛으로</span>
+                    <span class="block mt-1.5"><span class="text-brand">외식 문화의 새로운 기준</span>을 만듭니다</span>
+                </h1>
+                <p class="text-gray-700 text-base/[1.8] sm:text-lg/[1.8] md:text-xl/[1.8] max-w-3xl mx-auto mb-10 font-normal break-keep">
+                    1993년 설립 이래 끊임없는 메뉴 개발과 가맹점 상생 시스템을 바탕으로<br class="hidden md:block">
+                    대한민국을 넘어 세계인이 사랑하는 한식 문화를 선도합니다.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="theborn_brands.html" class="px-8 py-4 bg-white border-2 border-brand text-brand rounded-full font-bold hover:bg-brand-light transition-colors shadow-sm">
+                        대표 브랜드 보기
+                    </a>
+                    <a href="theborn_inquiry.html" class="px-8 py-4 bg-brand text-white rounded-full font-bold hover:bg-brand-hover transition-colors shadow-lg shadow-brand/30">
+                        가맹 상담 신청
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <button id="hero-video-toggle" type="button" class="absolute bottom-6 right-6 z-20 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/90 backdrop-blur-md border border-gray-200 text-gray-800 text-xs font-bold shadow-lg hover:border-brand hover:text-brand transition-colors" aria-pressed="false" aria-label="배경 영상 일시정지">
+            <span id="hero-video-icon" class="w-2.5 h-2.5 rounded-full bg-brand animate-pulse"></span>
+            <span id="hero-video-label">영상 일시정지</span>
+        </button>
+    </section>
+
+    <!-- CEO & Philosophy Section -->
+    <section id="ceo" class="reveal-section py-24 max-w-7xl mx-auto px-6 border-b border-gray-100">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+            <div class="rounded-2xl overflow-hidden border border-gray-200 bg-gray-50 h-96 relative shadow-xl shadow-brand/5">
+                <img src="a199ea18-2aeb-4214-a120-a402b54b7174.jpg" alt="더본코리아 R&D 셰프팀과 비전" class="w-full h-full object-cover object-bottom">
+                <img src="assets/vector/since1993_seal.svg" alt="SINCE 1993 THEBORN KOREA" class="absolute top-4 right-4 w-20 h-20 md:w-24 md:h-24 drop-shadow-md pointer-events-none select-none">
+                <div class="absolute bottom-4 left-4 bg-white/95 backdrop-blur-sm border border-red-100 px-4 py-2 rounded-xl shadow-sm">
+                    <span class="text-xs font-extrabold text-brand tracking-wider uppercase">Since 1993</span>
+                    <p class="text-xs font-semibold text-gray-800">R&amp;D · 물류 · 가맹 상생 인프라</p>
+                </div>
+            </div>
+            <div>
+                <span class="inline-flex items-center px-3 py-1 rounded-full bg-brand-light border border-brand/20 text-brand font-bold text-xs uppercase tracking-wider mb-4">Our Heritage</span>
+                <h2 class="text-2xl/[1.4] sm:text-3xl/[1.4] lg:text-[34px]/[1.45] font-extrabold text-gray-900 mb-6 tracking-tight break-keep">
+                    <span class="block">고객에게는 <span class="text-brand">기분 좋은 한 끼</span>를,</span>
+                    <span class="block mt-1">점주에게는 든든한 성공 파트너십을</span>
+                </h2>
+                <p class="text-gray-600 max-w-xl leading-[1.85] mb-8 break-keep">
+                    백종원 대표의 오랜 외식업 경험과 노하우로 탄생한 더본코리아는 식자재 유통부터 메뉴 R&amp;D, 체계적인 매장 교육까지 본사와 가맹점이 함께 성장하는 탄탄한 인프라를 구축하고 있습니다.
+                </p>
+                <a href="theborn_history.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand-light text-brand font-bold text-sm hover:bg-brand hover:text-white transition-colors">
+                    더본코리아 발자취(연혁) 자세히 보기 &rarr;
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Lineup Preview -->
+    <section class="reveal-section py-24 bg-gray-50 border-b border-gray-200/70">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <span class="inline-flex items-center px-3 py-1 rounded-full bg-brand/10 text-brand font-bold text-xs uppercase tracking-wider mb-3">Brand Lineup</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900">더본코리아 대표 브랜드</h2>
+                </div>
+                <a href="theborn_brands.html" class="mt-4 md:mt-0 text-sm font-bold text-brand hover:text-brand-hover transition-colors">
+                    전체 브랜드 라인업 보기 &rarr;
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white border border-gray-200 hover:border-brand/40 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="h-48 overflow-hidden bg-gray-100 relative">
+                        <img src="assets/images/global_kfood.jpg" alt="더본코리아 상생과 혁신의 외식 생태계" class="w-full h-full object-cover object-[50%_20%]">
+                    </div>
+                    <div class="p-7">
+                        <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-brand bg-brand-light px-2.5 py-1 rounded-full mb-3">Co-prosperity</span>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3 leading-snug">상생과 혁신의 외식 생태계</h3>
+                        <p class="text-gray-600 text-sm leading-[1.75]">가맹점과의 동반 성장을 최우선으로 생각하며 체계적인 물류 및 교육 시스템을 운영합니다.</p>
+                    </div>
+                </div>
+                <div class="bg-white border border-gray-200 hover:border-brand/40 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="h-48 overflow-hidden bg-brand-light relative">
+                        <img src="assets/images/main_banner.jpg" alt="세계로 뻗어나가는 한식 K-푸드 글로벌 맵" class="w-full h-full object-cover object-center">
+                    </div>
+                    <div class="p-7">
+                        <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-brand bg-brand-light px-2.5 py-1 rounded-full mb-3">Global K-Food</span>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3 leading-snug">세계로 뻗어나가는 한식</h3>
+                        <p class="text-gray-600 text-sm leading-[1.75]">대한민국을 넘어 글로벌 시장에서 K-푸드의 우수성과 매력을 널리 알리고 있습니다.</p>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-brand to-brand-dark text-white rounded-2xl overflow-hidden flex flex-col justify-center p-8 shadow-xl shadow-brand/25">
+                    <span class="inline-block w-fit px-3 py-1 rounded-full bg-white/15 text-white font-bold text-xs uppercase tracking-wider mb-3">Explore More</span>
+                    <h3 class="text-2xl font-extrabold mb-4 leading-snug">다양한 브랜드와 만나는 곳</h3>
+                    <p class="text-red-100 text-sm mb-6 leading-[1.75]">커피, 중식, 우동, 파스타 등 남녀노소 모두가 즐기는 더본코리아의 브랜드를 확인해보세요.</p>
+                    <a href="theborn_brands.html" class="inline-block text-center py-3.5 bg-white text-brand rounded-xl text-sm font-extrabold hover:bg-brand-light transition-colors shadow-sm">
+                        브랜드 라인업 전체보기 &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Official Brand Film & Media Showcase -->
+    <section id="media-showcase" class="reveal-section py-24 max-w-7xl mx-auto px-6 border-b border-gray-100">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+            <div>
+                <span class="inline-flex items-center px-3 py-1 rounded-full bg-brand-light border border-brand/20 text-brand font-bold text-xs uppercase tracking-wider mb-3">Official Film · YouTube</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900">영상으로 만나는 <span class="text-brand">더본코리아</span></h2>
+            </div>
+            <div class="flex flex-wrap gap-2">
+                <a href="https://www.youtube.com/@theborn_now" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full border border-gray-200 text-xs font-bold text-gray-700 hover:border-brand hover:text-brand transition-colors">
+                    더본NOW 채널 &nearr;
+                </a>
+                <a href="https://www.youtube.com/@TBK_theborn" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full border border-brand/30 bg-brand-light text-xs font-bold text-brand hover:bg-brand hover:text-white transition-colors">
+                    TBK 글로벌 채널 &nearr;
+                </a>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-3xl border border-gray-200/80 border-t-4 border-t-brand shadow-xl shadow-brand/5 overflow-hidden p-4 sm:p-6 md:p-8">
+            <div class="flex flex-wrap gap-2 mb-6" role="tablist" aria-label="더본코리아 공식 영상 선택">
+                <button type="button" class="video-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-brand text-white shadow-md shadow-brand/25 transition-all" data-video-id="aI5vDW5rUfo" data-video-thumb="assets/images/video_thumb_1.jpg" data-video-title="더본코리아 제3회 조리경연대회" data-video-channel="백종원 PAIK JONG WON · 공식 홈페이지 대표 영상" aria-pressed="true">
+                    01. 제3회 조리경연대회
+                </button>
+                <button type="button" class="video-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-gray-100 text-gray-700 hover:bg-brand-light hover:text-brand transition-all" data-video-id="nY3ibLP2xbo" data-video-thumb="assets/images/video_thumb_2.jpg" data-video-title="창녕 산토끼밥상 지역 상생 프로젝트" data-video-channel="더본NOW · 지역 상생 및 현장 스토리" aria-pressed="false">
+                    02. 지역 상생 프로젝트 (더본NOW)
+                </button>
+                <button type="button" class="video-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-gray-100 text-gray-700 hover:bg-brand-light hover:text-brand transition-all" data-video-id="teqdqkrduY8" data-video-thumb="assets/images/video_thumb_3.jpg" data-video-title="TBK 브랜드 레시피 쇼케이스" data-video-channel="TBK · 글로벌 B2B 소스·레시피 채널" aria-pressed="false">
+                    03. TBK 브랜드 레시피 (TBK)
+                </button>
+            </div>
+
+            <div id="video-stage" class="relative w-full aspect-video rounded-2xl overflow-hidden bg-gray-900 border border-gray-200 shadow-inner group">
+                <img id="video-poster" src="assets/images/video_thumb_1.jpg" alt="더본코리아 제3회 조리경연대회 썸네일" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02]">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 to-black/20"></div>
+                <div class="absolute top-4 left-4 flex items-center gap-2">
+                    <span class="px-3 py-1 rounded-full bg-brand text-white text-[11px] font-bold tracking-wider uppercase shadow-sm">Official Video</span>
+                    <span id="video-mode-badge" class="px-3 py-1 rounded-full bg-black/60 backdrop-blur-sm text-white text-[11px] font-medium border border-white/15">클릭하여 재생</span>
+                </div>
+                <button id="video-play-btn" type="button" class="absolute inset-0 flex flex-col items-center justify-center gap-3 focus:outline-none" aria-label="더본코리아 공식 영상 재생">
+                    <span class="w-20 h-20 rounded-full bg-brand group-hover:bg-brand-hover text-white flex items-center justify-center shadow-2xl shadow-brand/40 transition-transform duration-300 group-hover:scale-110 ring-4 ring-white/30">
+                        <svg class="w-8 h-8 ml-1" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M8 5v14l11-7z" />
+                        </svg>
+                    </span>
+                    <span id="video-play-caption" class="px-4 py-1.5 rounded-full bg-white/95 text-gray-900 text-xs font-bold shadow-md">
+                        영상 재생하기
+                    </span>
+                </button>
+            </div>
+
+            <div class="mt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 px-1">
+                <div>
+                    <p id="video-active-title" class="text-base sm:text-lg font-extrabold text-gray-900">더본코리아 제3회 조리경연대회</p>
+                    <p id="video-active-channel" class="text-xs sm:text-sm text-gray-500">백종원 PAIK JONG WON · 공식 홈페이지 대표 영상</p>
+                </div>
+                <a id="video-watch-link" href="https://www.youtube.com/watch?v=aI5vDW5rUfo" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-brand hover:underline shrink-0">
+                    YouTube에서 보기 &rarr;
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- B2B & Store CTA Section -->
+    <section class="reveal-section py-24 max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white border border-gray-200 border-t-4 border-t-gray-900 hover:border-t-brand rounded-2xl p-10 flex flex-col justify-between shadow-sm hover:shadow-xl transition-all duration-300">
+                <div>
+                    <span class="inline-block text-brand font-bold text-xs uppercase tracking-wider bg-brand-light px-3 py-1 rounded-full">Store Locator</span>
+                    <h3 class="text-2xl font-extrabold text-gray-900 mt-4 mb-4 leading-snug">전국 매장 찾기</h3>
+                    <p class="text-gray-600 text-sm mb-8 leading-[1.75]">가까운 더본코리아 브랜드 매장을 검색하고 위치를 확인해 보세요.</p>
+                </div>
+                <a href="theborn_store.html" class="inline-block w-fit px-6 py-3 bg-gray-900 text-white rounded-xl text-sm font-bold hover:bg-brand transition-colors">
+                    매장 검색 바로가기 &rarr;
+                </a>
+            </div>
+            <div class="bg-brand-light border border-brand/25 border-t-4 border-t-brand rounded-2xl p-10 flex flex-col justify-between shadow-sm hover:shadow-xl transition-all duration-300">
+                <div>
+                    <span class="inline-block text-white font-bold text-xs uppercase tracking-wider bg-brand px-3 py-1 rounded-full">Franchise Partner</span>
+                    <h3 class="text-2xl font-extrabold text-gray-900 mt-4 mb-4 leading-snug">성공적인 창업을 위한 첫걸음</h3>
+                    <p class="text-gray-700 text-sm mb-8 leading-[1.75]">브랜드별 맞춤 상담과 상권 분석을 통해 예비 점주님의 안정적인 창업을 지원합니다.</p>
+                </div>
+                <a href="theborn_inquiry.html" class="inline-block w-fit px-6 py-3 bg-brand text-white rounded-xl text-sm font-bold hover:bg-brand-hover transition-colors shadow-md shadow-brand/25">
+                    온라인 창업 문의하기 &rarr;
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 홈페이지 접속 환영 할인 주문 이벤트 플로팅 배지 -->
+    <a id="floating-event-btn" href="theborn_event.html" class="fixed bottom-6 left-6 z-40 inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-brand hover:bg-brand-hover text-white text-xs font-extrabold shadow-xl shadow-brand/35 transition-all hover:scale-105">
+        <span class="px-1.5 py-0.5 rounded bg-white text-brand text-[10px] font-black">EVENT</span>
+        <span>최대 30% 할인 주문 이벤트 &rarr;</span>
+    </a>
+
+    <!-- 홈페이지 접속 할인 이벤트 팝업 모달 -->
+    <div id="welcome-event-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-gray-900/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="welcome-event-title">
+        <div class="bg-white rounded-3xl max-w-md w-full overflow-hidden shadow-2xl border border-red-100">
+            <div class="bg-gradient-to-r from-brand to-brand-dark text-white px-6 py-5 text-center relative">
+                <button id="welcome-event-close-x" type="button" class="absolute top-3.5 right-3.5 p-1.5 rounded-full bg-white/15 text-white hover:bg-white/25 transition-colors" aria-label="이벤트 팝업 닫기">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+                <span class="inline-block px-3 py-1 rounded-full bg-white/20 text-white text-[11px] font-bold tracking-wider uppercase mb-2">SPECIAL EVENT · 홈페이지 방문 혜택</span>
+                <h2 id="welcome-event-title" class="text-2xl font-black leading-snug">
+                    최대 30% OFF + 2,000원 추가 쿠폰
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-3 gap-1 bg-gray-100 h-28">
+                <img src="assets/images/brand_hongkong.jpg" alt="홍콩반점0410 할인 메뉴" class="w-full h-full object-cover">
+                <img src="assets/images/brand_paikdabang.jpg" alt="빽다방 할인 메뉴" class="w-full h-full object-cover">
+                <img src="assets/images/brand_rollingpasta.jpg" alt="롤링파스타 할인 메뉴" class="w-full h-full object-cover">
+            </div>
+
+            <div class="p-6 text-center">
+                <p class="text-sm text-gray-700 leading-relaxed mb-5 break-keep">
+                    홈페이지 방문 고객 전용! 가상 온라인 픽업 주문 시 대표 브랜드 세트 메뉴를 <strong class="text-brand font-extrabold">최대 30% 할인가</strong>와 웰컴 쿠폰(<span class="font-bold text-gray-900">THEBORN2026</span>) 혜택으로 만나보세요.
+                </p>
+                <a href="theborn_event.html" class="block w-full py-3.5 rounded-xl bg-brand hover:bg-brand-hover text-white text-sm font-extrabold shadow-lg shadow-brand/25 transition-colors mb-3">
+                    할인 주문 이벤트 바로가기 &rarr;
+                </a>
+                <div class="flex items-center justify-between text-xs text-gray-500 pt-2 border-t border-gray-100">
+                    <button id="welcome-event-hide-today" type="button" class="hover:text-brand font-medium transition-colors">
+                        오늘 하루 보지 않기
+                    </button>
+                    <button id="welcome-event-close-btn" type="button" class="hover:text-gray-900 font-bold transition-colors">
+                        닫기
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 text-gray-600 py-16 border-t-4 border-brand">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-12 mb-12">
+                <div class="md:col-span-2">
+                    <img src="assets/logos/theborn_logo.png" alt="더본코리아 THEBORN KOREA" class="h-8 w-auto object-contain mb-4">
+                    <p class="text-sm text-gray-500 mb-6 max-w-md leading-[1.8]">
+                        (주)더본코리아 | 대표이사: 백종원 | 사업자등록번호: 211-86-00870<br>
+                        서울특별시 강남구 봉은사로 1길 39, 5~6층(논현동, 유성빌딩)
+                    </p>
+                    <p class="text-sm font-bold text-gray-900 mb-1.5">
+                        <span class="inline-block text-xs font-extrabold text-brand bg-brand-light px-2 py-0.5 rounded mr-2">본사 및 가맹상담</span>02-549-3864
+                    </p>
+                    <p class="text-sm font-bold text-gray-900">
+                        <span class="inline-block text-xs font-extrabold text-brand bg-brand-light px-2 py-0.5 rounded mr-2">고객센터</span>1544-2360
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-gray-900 font-bold mb-4">바로가기</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="theborn_korea_rebranding.html" class="text-brand font-bold">홈</a></li>
+                        <li><a href="theborn_history.html" class="hover:text-brand transition-colors">더본코리아 발자취</a></li>
+                        <li><a href="theborn_brands.html" class="hover:text-brand transition-colors">대표 브랜드 소개</a></li>
+                        <li><a href="theborn_store.html" class="hover:text-brand transition-colors">전국 매장찾기</a></li>
+                        <li><a href="theborn_event.html" class="hover:text-brand transition-colors">할인 주문 이벤트</a></li>
+                        <li><a href="theborn_inquiry.html" class="hover:text-brand transition-colors">창업 문의</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 pt-8 text-xs text-gray-500 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+                <p>© THEBORN KOREA INC. ALL RIGHTS RESERVED.</p>
+                <p class="text-brand font-semibold">Global Food Service Leader</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const heroVideo = document.getElementById("hero-bg-video");
+            const heroVideoToggle = document.getElementById("hero-video-toggle");
+            const heroVideoIcon = document.getElementById("hero-video-icon");
+            const heroVideoLabel = document.getElementById("hero-video-label");
+            const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+            function syncHeroVideoUI(isPaused) {
+                if (!heroVideoToggle || !heroVideoLabel || !heroVideoIcon) return;
+                heroVideoToggle.setAttribute("aria-pressed", String(isPaused));
+                heroVideoToggle.setAttribute("aria-label", isPaused ? "배경 영상 재생" : "배경 영상 일시정지");
+                heroVideoLabel.textContent = isPaused ? "영상 재생" : "영상 일시정지";
+                heroVideoIcon.className = isPaused
+                    ? "w-2.5 h-2.5 rounded-full bg-gray-400"
+                    : "w-2.5 h-2.5 rounded-full bg-brand animate-pulse";
+            }
+
+            if (heroVideo && heroVideoToggle) {
+                if (prefersReducedMotion) {
+                    heroVideo.pause();
+                    syncHeroVideoUI(true);
+                }
+                heroVideoToggle.addEventListener("click", () => {
+                    if (heroVideo.paused) {
+                        heroVideo.play().catch(() => {});
+                        syncHeroVideoUI(false);
+                    } else {
+                        heroVideo.pause();
+                        syncHeroVideoUI(true);
+                    }
+                });
+            }
+
+            const menuBtn = document.getElementById("mobile-menu-btn");
+            const mobileMenu = document.getElementById("mobile-menu");
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener("click", () => {
+                    const isHidden = mobileMenu.classList.toggle("hidden");
+                    menuBtn.setAttribute("aria-expanded", String(!isHidden));
+                });
+            }
+
+            const sections = document.querySelectorAll(".reveal-section");
+            if ("IntersectionObserver" in window) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add("is-visible");
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.12 });
+                sections.forEach((sec) => observer.observe(sec));
+            } else {
+                sections.forEach((sec) => sec.classList.add("is-visible"));
+            }
+
+            const videoTabs = document.querySelectorAll(".video-tab");
+            const videoStage = document.getElementById("video-stage");
+            const videoPoster = document.getElementById("video-poster");
+            const videoPlayBtn = document.getElementById("video-play-btn");
+            const videoModeBadge = document.getElementById("video-mode-badge");
+            const videoPlayCaption = document.getElementById("video-play-caption");
+            const activeTitle = document.getElementById("video-active-title");
+            const activeChannel = document.getElementById("video-active-channel");
+            const watchLink = document.getElementById("video-watch-link");
+
+            const isHttpOrigin = window.location.protocol === "http:" || window.location.protocol === "https:";
+            let currentVideoId = "aI5vDW5rUfo";
+            let currentVideoTitle = "더본코리아 제3회 조리경연대회";
+            let inlineIframe = null;
+
+            if (videoModeBadge && videoPlayCaption) {
+                if (isHttpOrigin) {
+                    videoModeBadge.textContent = "클릭하여 페이지 내 재생";
+                    videoPlayCaption.textContent = "페이지 내에서 바로 재생";
+                } else {
+                    videoModeBadge.textContent = "로컬 파일 모드 · YouTube 새 창 재생";
+                    videoPlayCaption.textContent = "클릭 시 YouTube에서 바로 재생";
+                }
+            }
+
+            function mountOrOpenVideo() {
+                if (!isHttpOrigin) {
+                    window.open(`https://www.youtube.com/watch?v=${currentVideoId}`, "_blank", "noopener,noreferrer");
+                    return;
+                }
+                if (!videoStage) return;
+                if (!inlineIframe) {
+                    videoStage.innerHTML = "";
+                    inlineIframe = document.createElement("iframe");
+                    inlineIframe.className = "w-full h-full";
+                    inlineIframe.setAttribute("allow", "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share");
+                    inlineIframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+                    inlineIframe.setAttribute("allowfullscreen", "");
+                    videoStage.appendChild(inlineIframe);
+                }
+                inlineIframe.title = currentVideoTitle;
+                inlineIframe.src = `https://www.youtube.com/embed/${currentVideoId}?autoplay=1&rel=0&playsinline=1`;
+            }
+
+            if (videoPlayBtn) {
+                videoPlayBtn.addEventListener("click", mountOrOpenVideo);
+            }
+
+            videoTabs.forEach((tab) => {
+                tab.addEventListener("click", () => {
+                    const id = tab.dataset.videoId;
+                    const thumb = tab.dataset.videoThumb;
+                    const title = tab.dataset.videoTitle;
+                    const channel = tab.dataset.videoChannel;
+                    if (!id) return;
+
+                    currentVideoId = id;
+                    currentVideoTitle = title || "더본코리아 공식 영상";
+
+                    if (inlineIframe && isHttpOrigin) {
+                        inlineIframe.title = currentVideoTitle;
+                        inlineIframe.src = `https://www.youtube.com/embed/${id}?autoplay=1&rel=0&playsinline=1`;
+                    } else if (videoPoster && thumb) {
+                        videoPoster.src = thumb;
+                        videoPoster.alt = `${currentVideoTitle} 썸네일`;
+                    }
+
+                    if (activeTitle) activeTitle.textContent = currentVideoTitle;
+                    if (activeChannel) activeChannel.textContent = channel || "";
+                    if (watchLink) watchLink.href = `https://www.youtube.com/watch?v=${id}`;
+
+                    videoTabs.forEach((t) => {
+                        const active = t === tab;
+                        t.setAttribute("aria-pressed", String(active));
+                        t.className = active
+                            ? "video-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-brand text-white shadow-md shadow-brand/25 transition-all"
+                            : "video-tab px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-gray-100 text-gray-700 hover:bg-brand-light hover:text-brand transition-all";
+                    });
+                });
+            });
+
+            // 홈페이지 접속 환영 할인 이벤트 팝업 제어
+            const welcomeModal = document.getElementById("welcome-event-modal");
+            const closeX = document.getElementById("welcome-event-close-x");
+            const closeBtn = document.getElementById("welcome-event-close-btn");
+            const hideTodayBtn = document.getElementById("welcome-event-hide-today");
+            const todayKey = new Date().toISOString().slice(0, 10);
+
+            function closeWelcomeModal() {
+                if (welcomeModal) welcomeModal.classList.add("hidden");
+            }
+
+            try {
+                if (welcomeModal && localStorage.getItem("theborn_event_hide_date") !== todayKey) {
+                    setTimeout(() => {
+                        welcomeModal.classList.remove("hidden");
+                    }, 450);
+                }
+            } catch (e) {
+                if (welcomeModal) {
+                    setTimeout(() => {
+                        welcomeModal.classList.remove("hidden");
+                    }, 450);
+                }
+            }
+
+            if (closeX) closeX.addEventListener("click", closeWelcomeModal);
+            if (closeBtn) closeBtn.addEventListener("click", closeWelcomeModal);
+            if (hideTodayBtn) {
+                hideTodayBtn.addEventListener("click", () => {
+                    try {
+                        localStorage.setItem("theborn_event_hide_date", todayKey);
+                    } catch (e) {}
+                    closeWelcomeModal();
+                });
+            }
+            if (welcomeModal) {
+                welcomeModal.addEventListener("click", (e) => {
+                    if (e.target === welcomeModal) closeWelcomeModal();
+                });
+            }
+            document.addEventListener("keydown", (e) => {
+                if (e.key === "Escape" && welcomeModal && !welcomeModal.classList.contains("hidden")) {
+                    closeWelcomeModal();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

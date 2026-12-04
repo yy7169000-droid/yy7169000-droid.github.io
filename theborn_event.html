@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="더본코리아 리브랜딩 기념 홈페이지 방문 고객 전용! 대표 브랜드 세트 메뉴 가상 온라인 주문 시 최대 30% 할인 + 웰컴 쿠폰 혜택을 체험해 보세요.">
+    <title>THEBORN KOREA - 온라인 할인 주문 이벤트</title>
+    <link rel="icon" type="image/png" href="assets/logos/theborn_favicon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            DEFAULT: '#e41e25',
+                            hover: '#c3171f',
+                            dark: '#9f1218',
+                            light: '#fef2f2',
+                            soft: '#fee2e2'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Pretendard', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'Roboto', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { scroll-behavior: smooth; }
+        .sub-hero {
+            background: linear-gradient(135deg, #ffffff 0%, #fef2f2 55%, #ffffff 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .menu-card:hover .menu-photo {
+            transform: scale(1.06);
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html, body { scroll-behavior: auto; }
+            .menu-card:hover .menu-photo { transform: none; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased overflow-x-hidden break-keep">
+
+    <!-- Header -->
+    <header class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-200/80 shadow-sm">
+        <div class="h-1 w-full bg-brand"></div>
+        <div class="max-w-7xl mx-auto px-6 h-[76px] flex items-center justify-between">
+            <a href="theborn_korea_rebranding.html" class="flex items-center">
+                <img src="assets/logos/theborn_logo.png" alt="더본코리아 THEBORN KOREA" class="h-8 md:h-9 w-auto object-contain">
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-gray-600" aria-label="주요 메뉴">
+                <a href="theborn_korea_rebranding.html" class="hover:text-brand transition-colors py-1">홈</a>
+                <a href="theborn_history.html" class="hover:text-brand transition-colors py-1">발자취</a>
+                <a href="theborn_brands.html" class="hover:text-brand transition-colors py-1">대표 브랜드</a>
+                <a href="theborn_store.html" class="hover:text-brand transition-colors py-1">매장찾기</a>
+                <a href="theborn_event.html" class="text-brand font-extrabold relative py-1 inline-flex items-center gap-1.5 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:bg-brand after:rounded-full" aria-current="page">
+                    이벤트
+                    <span class="px-1.5 py-0.5 text-[10px] font-extrabold bg-brand text-white rounded-full leading-none">HOT</span>
+                </a>
+            </nav>
+            <div class="flex items-center gap-3">
+                <a href="theborn_inquiry.html" class="bg-brand text-white px-5 py-2.5 rounded-full text-sm font-bold hover:bg-brand-hover transition-all shadow-md shadow-brand/25">
+                    창업 문의
+                </a>
+                <button id="mobile-menu-btn" type="button" class="md:hidden p-2 rounded-lg text-gray-700 hover:bg-brand-light hover:text-brand transition-colors" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobile-menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 shadow-lg">
+            <nav class="px-6 py-4 space-y-1.5 text-sm font-semibold" aria-label="모바일 메뉴">
+                <a href="theborn_korea_rebranding.html" class="block px-4 py-2.5 rounded-xl text-gray-700 hover:bg-gray-50 hover:text-brand transition-colors">홈</a>
+                <a href="theborn_history.html" class="block px-4 py-2.5 rounded-xl text-gray-700 hover:bg-gray-50 hover:text-brand transition-colors">발자취</a>
+                <a href="theborn_brands.html" class="block px-4 py-2.5 rounded-xl text-gray-700 hover:bg-gray-50 hover:text-brand transition-colors">대표 브랜드</a>
+                <a href="theborn_store.html" class="block px-4 py-2.5 rounded-xl text-gray-700 hover:bg-gray-50 hover:text-brand transition-colors">매장찾기</a>
+                <a href="theborn_event.html" class="block px-4 py-2.5 rounded-xl bg-brand-light text-brand font-bold">할인 주문 이벤트 (HOT)</a>
+                <a href="theborn_inquiry.html" class="block px-4 py-2.5 rounded-xl text-brand hover:bg-brand-light transition-colors font-bold">창업 문의</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Event Sub Hero -->
+    <section class="sub-hero pt-36 pb-16 border-b border-red-100">
+        <div class="absolute -top-20 right-10 w-80 h-80 bg-brand/10 blur-3xl rounded-full pointer-events-none"></div>
+        <div class="absolute -bottom-20 left-10 w-80 h-80 bg-brand/10 blur-3xl rounded-full pointer-events-none"></div>
+        <img src="assets/vector/hero_wave_ribbon.svg" alt="" aria-hidden="true" class="absolute bottom-0 inset-x-0 w-full h-24 md:h-32 object-cover pointer-events-none select-none z-0">
+
+        <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand text-white font-bold tracking-wider text-xs mb-5 uppercase shadow-sm">
+                REBRANDING SPECIAL EVENT · 홈페이지 방문 고객 전용
+            </span>
+            <h1 class="text-3xl/[1.35] sm:text-4xl/[1.35] md:text-5xl/[1.3] font-black text-gray-900 mb-5 tracking-tight">
+                홈페이지 주문 시 <span class="text-brand">최대 30% 즉시 할인</span>
+            </h1>
+            <p class="text-base/[1.75] sm:text-lg/[1.75] text-gray-600 max-w-2xl mx-auto mb-8">
+                더본코리아 공식 홈페이지 방문을 환영합니다! 아래 가상 온라인 주문 체험에서 대표 브랜드 인기 세트 메뉴를 선택하면 이벤트 할인가와 웰컴 쿠폰이 자동으로 적용됩니다.
+            </p>
+
+            <!-- 카운트다운 & 웰컴 쿠폰 배너 -->
+            <div class="flex flex-col md:flex-row items-stretch justify-center gap-4 max-w-3xl mx-auto">
+                <div class="flex-1 bg-white rounded-2xl border border-red-100 px-6 py-4 shadow-md flex items-center justify-between gap-4">
+                    <div class="text-left">
+                        <p class="text-[11px] font-extrabold text-brand uppercase tracking-wider">Today Only</p>
+                        <p class="text-xs font-semibold text-gray-600">오늘의 할인 종료까지</p>
+                    </div>
+                    <p id="event-countdown" class="text-2xl font-black text-gray-900 tabular-nums tracking-tight">00:00:00</p>
+                </div>
+
+                <div class="flex-1 bg-gradient-to-r from-brand to-brand-dark text-white rounded-2xl px-6 py-4 shadow-lg shadow-brand/20 flex items-center justify-between gap-4">
+                    <div class="text-left">
+                        <p class="text-[11px] font-bold text-red-100 uppercase tracking-wider">웰컴 쿠폰 코드 (1만원↑ 2천원 추가할인)</p>
+                        <p class="text-lg font-black tracking-wider">THEBORN2026</p>
+                    </div>
+                    <button id="copy-apply-coupon-btn" type="button" class="px-3.5 py-2 rounded-xl bg-white text-brand text-xs font-extrabold hover:bg-brand-light transition-colors shrink-0 shadow-sm">
+                        적용됨 ✓
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Virtual Order Workspace -->
+    <section class="py-16 max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+            <!-- Left Column: 브랜드별 할인 메뉴 선택 -->
+            <div class="lg:col-span-8">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+                    <div>
+                        <span class="text-xs font-extrabold text-brand uppercase tracking-wider">Step 01</span>
+                        <h2 class="text-2xl font-black text-gray-900">브랜드별 이벤트 세트 메뉴</h2>
+                    </div>
+                    <span class="text-xs font-semibold text-gray-500">메뉴를 클릭해 가상 주문서에 담아보세요</span>
+                </div>
+
+                <!-- 브랜드 필터 탭 -->
+                <div id="event-brand-tabs" class="flex flex-wrap gap-2 mb-8" role="tablist" aria-label="브랜드별 할인 메뉴 필터">
+                    <button type="button" data-brand="전체" class="event-tab px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-brand text-white shadow-md shadow-brand/25 transition-all" aria-pressed="true">전체 (7)</button>
+                    <button type="button" data-brand="빽다방" class="event-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-gray-600 border border-gray-200 hover:border-brand hover:text-brand transition-all" aria-pressed="false">빽다방</button>
+                    <button type="button" data-brand="홍콩반점0410" class="event-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-gray-600 border border-gray-200 hover:border-brand hover:text-brand transition-all" aria-pressed="false">홍콩반점0410</button>
+                    <button type="button" data-brand="역전우동0410" class="event-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-gray-600 border border-gray-200 hover:border-brand hover:text-brand transition-all" aria-pressed="false">역전우동0410</button>
+                    <button type="button" data-brand="롤링파스타" class="event-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-gray-600 border border-gray-200 hover:border-brand hover:text-brand transition-all" aria-pressed="false">롤링파스타</button>
+                    <button type="button" data-brand="한신포차" class="event-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-gray-600 border border-gray-200 hover:border-brand hover:text-brand transition-all" aria-pressed="false">한신포차</button>
+                    <button type="button" data-brand="연돈볼카츠" class="event-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-gray-600 border border-gray-200 hover:border-brand hover:text-brand transition-all" aria-pressed="false">연돈볼카츠</button>
+                    <button type="button" data-brand="백스비어" class="event-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-gray-600 border border-gray-200 hover:border-brand hover:text-brand transition-all" aria-pressed="false">백스비어</button>
+                </div>
+
+                <!-- 7개 할인 메뉴 카드 그리드 -->
+                <div id="event-menu-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- JS로 렌더링 됩니다 -->
+                </div>
+            </div>
+
+            <!-- Right Column: 실시간 가상 주문서 & 할인 계산기 -->
+            <aside class="lg:col-span-4 lg:sticky lg:top-28 bg-white rounded-2xl border border-gray-200/80 border-t-4 border-t-brand shadow-xl shadow-brand/5 p-6">
+                <div class="flex items-center justify-between border-b border-gray-100 pb-4 mb-5">
+                    <div>
+                        <span class="text-[11px] font-extrabold text-brand uppercase tracking-wider">Step 02</span>
+                        <h2 class="text-xl font-black text-gray-900">가상 할인 주문서</h2>
+                    </div>
+                    <button id="clear-cart-btn" type="button" class="text-xs font-bold text-gray-400 hover:text-brand transition-colors">
+                        비우기
+                    </button>
+                </div>
+
+                <!-- 장바구니 목록 -->
+                <div id="cart-items" class="space-y-3 mb-5 max-h-64 overflow-y-auto pr-1">
+                    <!-- JS로 렌더링 됩니다 -->
+                </div>
+
+                <!-- 홈페이지 접속 웰컴 쿠폰 적용 박스 -->
+                <div class="rounded-xl bg-brand-light border border-brand/20 p-4 mb-5">
+                    <div class="flex items-center justify-between gap-2 mb-2">
+                        <label for="coupon-checkbox" class="flex items-center gap-2 text-xs font-extrabold text-gray-900 cursor-pointer">
+                            <input id="coupon-checkbox" type="checkbox" checked class="w-4 h-4 accent-brand rounded">
+                            <span>홈페이지 접속 웰컴 쿠폰 (2,000원)</span>
+                        </label>
+                        <span class="px-2 py-0.5 rounded bg-brand text-white text-[10px] font-bold">THEBORN2026</span>
+                    </div>
+                    <p id="coupon-status-text" class="text-[11px] text-gray-600 leading-relaxed">
+                        이벤트 할인가 10,000원 이상 담으면 2,000원이 추가 할인됩니다.
+                    </p>
+                </div>
+
+                <!-- 가격 및 할인 요약 -->
+                <div class="space-y-2.5 text-sm border-t border-b border-gray-100 py-4 mb-5">
+                    <div class="flex justify-between text-gray-500">
+                        <span>정상가 합계</span>
+                        <span id="summary-original" class="line-through">0원</span>
+                    </div>
+                    <div class="flex justify-between text-brand font-bold">
+                        <span>이벤트 기본 할인</span>
+                        <span id="summary-event-discount">-0원</span>
+                    </div>
+                    <div class="flex justify-between text-brand font-bold">
+                        <span>웰컴 쿠폰 추가 할인</span>
+                        <span id="summary-coupon-discount">-0원</span>
+                    </div>
+                    <div class="pt-2 flex items-center justify-between">
+                        <span class="font-extrabold text-gray-900">최종 가상 결제 금액</span>
+                        <span id="summary-final" class="text-2xl font-black text-brand">0원</span>
+                    </div>
+                    <div class="bg-gray-900 text-white rounded-xl px-3.5 py-2 flex items-center justify-between text-xs">
+                        <span class="font-semibold text-gray-300">총 절약 혜택</span>
+                        <span id="summary-total-saved" class="font-black text-red-400">0원 할인</span>
+                    </div>
+                </div>
+
+                <!-- 가상 픽업 주문 폼 -->
+                <form id="event-order-form" class="space-y-3.5">
+                    <div>
+                        <label for="pickup-store" class="block text-xs font-bold text-gray-700 mb-1.5">가상 픽업 매장 선택 <span class="text-brand">*</span></label>
+                        <select id="pickup-store" required class="w-full bg-gray-50 border border-gray-300 text-gray-900 text-xs sm:text-sm rounded-lg focus:ring-2 focus:ring-brand/20 focus:border-brand p-2.5 outline-none transition">
+                            <option value="">픽업 매장을 선택하세요</option>
+                            <option value="빽다방 강남논현점">빽다방 강남논현점 (서울 강남구)</option>
+                            <option value="한신포차 논현본점">한신포차 논현본점 (서울 강남구)</option>
+                            <option value="홍콩반점0410 부천역점">홍콩반점0410 부천역점 (경기 부천시)</option>
+                            <option value="역전우동0410 구월로데오점">역전우동0410 구월로데오점 (인천 남동구)</option>
+                            <option value="롤링파스타 홍대입구점">롤링파스타 홍대입구점 (서울 마포구)</option>
+                            <option value="연돈볼카츠 강남대로점">연돈볼카츠 강남대로점 (서울 서초구)</option>
+                            <option value="백스비어 신중동역점">백스비어 신중동역점 (경기 부천시)</option>
+                        </select>
+                    </div>
+                    <div class="grid grid-cols-2 gap-2.5">
+                        <div>
+                            <label for="order-name" class="block text-xs font-bold text-gray-700 mb-1.5">주문자 성함 <span class="text-brand">*</span></label>
+                            <input id="order-name" type="text" required placeholder="홍길동" class="w-full bg-gray-50 border border-gray-300 text-gray-900 text-xs sm:text-sm rounded-lg focus:ring-2 focus:ring-brand/20 focus:border-brand p-2.5 outline-none transition">
+                        </div>
+                        <div>
+                            <label for="order-phone" class="block text-xs font-bold text-gray-700 mb-1.5">연락처 <span class="text-brand">*</span></label>
+                            <input id="order-phone" type="tel" required maxlength="13" placeholder="010-0000-0000" class="w-full bg-gray-50 border border-gray-300 text-gray-900 text-xs sm:text-sm rounded-lg focus:ring-2 focus:ring-brand/20 focus:border-brand p-2.5 outline-none transition">
+                        </div>
+                    </div>
+                    <button id="submit-order-btn" type="submit" disabled class="w-full py-3.5 bg-brand text-white rounded-xl text-sm font-extrabold hover:bg-brand-hover disabled:bg-gray-300 disabled:cursor-not-allowed shadow-lg shadow-brand/25 transition-all">
+                        가상 할인 주문 완료하기
+                    </button>
+                    <p class="text-[11px] text-center text-gray-400">
+                        ※ 본 주문은 리브랜딩 이벤트 가상 체험으로 실제 결제·발송되지 않습니다.
+                    </p>
+                </form>
+            </aside>
+
+        </div>
+
+        <!-- 유의사항 안내 박스 -->
+        <div class="mt-14 bg-white rounded-2xl border border-gray-200 p-6 md:p-8 shadow-sm">
+            <h3 class="text-sm font-extrabold text-gray-900 mb-3 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-brand"></span>
+                홈페이지 온라인 할인 주문 이벤트 안내
+            </h3>
+            <ul class="text-xs sm:text-sm text-gray-600 space-y-1.5 leading-relaxed">
+                <li>• 본 페이지는 더본코리아 리브랜딩 웹사이트의 가상 온라인 픽업 주문 및 할인 체험 이벤트 데모입니다.</li>
+                <li>• 메뉴별 기본 할인(25%~30%)은 장바구니에 담는 즉시 반영되며, 이벤트 할인가 기준 10,000원 이상 시 웰컴 쿠폰(THEBORN2026)으로 2,000원이 추가 할인됩니다.</li>
+                <li>• 실제 매장 위치 확인은 <a href="theborn_store.html" class="text-brand font-bold hover:underline">전국 매장찾기</a> 페이지에서 이용하실 수 있습니다.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 가상 주문 영수증 완료 모달 -->
+    <div id="order-receipt-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-gray-900/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="receipt-modal-title">
+        <div class="bg-white rounded-3xl max-w-md w-full overflow-hidden shadow-2xl border border-red-100">
+            <div class="bg-gradient-to-r from-brand to-brand-dark text-white px-7 py-6 text-center">
+                <span class="inline-block px-3 py-1 rounded-full bg-white/20 text-white text-[11px] font-bold mb-2">가상 체험 주문 · 실제 결제되지 않습니다</span>
+                <h3 id="receipt-modal-title" class="text-2xl font-black">할인 주문이 완료되었습니다!</h3>
+                <p id="receipt-order-number" class="text-xs text-red-100 mt-1 font-semibold tracking-wider"></p>
+            </div>
+            <div class="p-7 space-y-4">
+                <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100 text-xs space-y-1.5">
+                    <div class="flex justify-between">
+                        <span class="text-gray-500">주문자</span>
+                        <span id="receipt-customer" class="font-bold text-gray-900"></span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-gray-500">픽업 매장</span>
+                        <span id="receipt-store" class="font-bold text-brand"></span>
+                    </div>
+                </div>
+
+                <div>
+                    <p class="text-xs font-bold text-gray-500 uppercase tracking-wider mb-2">주문 내역</p>
+                    <ul id="receipt-items-list" class="text-xs text-gray-700 space-y-1.5 border-b border-gray-100 pb-3"></ul>
+                </div>
+
+                <div class="space-y-1.5 text-sm">
+                    <div class="flex justify-between text-brand font-bold">
+                        <span>총 할인 금액</span>
+                        <span id="receipt-saved"></span>
+                    </div>
+                    <div class="flex justify-between items-center pt-1">
+                        <span class="font-extrabold text-gray-900">최종 가상 결제 금액</span>
+                        <span id="receipt-final" class="text-2xl font-black text-brand"></span>
+                    </div>
+                </div>
+
+                <div class="pt-2 flex gap-3">
+                    <a href="theborn_store.html" class="flex-1 text-center py-3 bg-gray-100 text-gray-800 rounded-xl text-sm font-bold hover:bg-gray-200 transition">매장 위치 보기</a>
+                    <button id="receipt-close-btn" type="button" class="flex-1 py-3 bg-brand text-white rounded-xl text-sm font-bold hover:bg-brand-hover transition shadow-md shadow-brand/25">확인</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 text-gray-600 py-16 border-t-4 border-brand mt-10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-12">
+                <div class="md:col-span-2">
+                    <img src="assets/logos/theborn_logo.png" alt="더본코리아 THEBORN KOREA" class="h-8 w-auto object-contain mb-4">
+                    <p class="text-sm text-gray-500 mb-6 max-w-md leading-relaxed">
+                        (주)더본코리아 | 대표이사: 백종원 | 사업자등록번호: 211-86-00870<br>
+                        서울특별시 강남구 봉은사로 1길 39, 5~6층(논현동, 유성빌딩)
+                    </p>
+                    <p class="text-sm font-bold text-gray-900 mb-1.5">
+                        <span class="inline-block text-xs font-extrabold text-brand bg-brand-light px-2 py-0.5 rounded mr-2">본사 및 가맹상담</span>02-549-3864
+                    </p>
+                    <p class="text-sm font-bold text-gray-900">
+                        <span class="inline-block text-xs font-extrabold text-brand bg-brand-light px-2 py-0.5 rounded mr-2">고객센터</span>1544-2360
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-gray-900 font-bold mb-4">바로가기</h3>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="theborn_korea_rebranding.html" class="hover:text-brand transition-colors">홈</a></li>
+                        <li><a href="theborn_history.html" class="hover:text-brand transition-colors">더본코리아 발자취</a></li>
+                        <li><a href="theborn_brands.html" class="hover:text-brand transition-colors">대표 브랜드 소개</a></li>
+                        <li><a href="theborn_store.html" class="hover:text-brand transition-colors">전국 매장찾기</a></li>
+                        <li><a href="theborn_event.html" class="text-brand font-bold">할인 주문 이벤트</a></li>
+                        <li><a href="theborn_inquiry.html" class="hover:text-brand transition-colors">창업 문의</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 pt-8 text-xs text-gray-500 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+                <p>© THEBORN KOREA INC. ALL RIGHTS RESERVED.</p>
+                <p class="text-brand font-semibold">Global Food Service Leader</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const eventMenus = [
+            {
+                id: "paikdabang-set",
+                brand: "빽다방",
+                name: "앗!메리카노(ICED) + 사라다빵 세트",
+                desc: "시원한 빽다방 시그니처 아메리카노와 든든한 추억의 사라다빵 조합",
+                originalPrice: 5500,
+                discountRate: 30,
+                eventPrice: 3850,
+                photo: "assets/images/brand_paikdabang.jpg",
+                logo: "assets/logos/logo_paikdabang.png",
+                photoPosition: "object-center"
+            },
+            {
+                id: "hongkong-set",
+                brand: "홍콩반점0410",
+                name: "불향 짬뽕 + 미니 탕수육 세트",
+                desc: "깊은 불향의 얼큰한 짬뽕과 바삭한 찹쌀 탕수육을 한 번에!",
+                originalPrice: 15000,
+                discountRate: 25,
+                eventPrice: 11250,
+                photo: "assets/images/brand_hongkong.jpg",
+                logo: "assets/logos/logo_hongkong.png",
+                photoPosition: "object-center"
+            },
+            {
+                id: "udon-set",
+                brand: "역전우동0410",
+                name: "옛날우동 + 명란미니덮밥 세트",
+                desc: "진한 가쓰오 육수의 따뜻한 우동과 고소한 명란덮밥 인기 세트",
+                originalPrice: 9500,
+                discountRate: 25,
+                eventPrice: 7100,
+                photo: "assets/images/brand_udon.jpg",
+                logo: "assets/logos/logo_udon.png",
+                photoPosition: "object-center"
+            },
+            {
+                id: "rolling-set",
+                brand: "롤링파스타",
+                name: "매운우삼겹토마토파스타 + 고르곤졸라피자",
+                desc: "인기 No.1 파스타와 달콤한 고르곤졸라 피자의 가성비 다이닝 세트",
+                originalPrice: 18900,
+                discountRate: 30,
+                eventPrice: 13230,
+                photo: "assets/images/brand_rollingpasta.jpg",
+                logo: "assets/logos/logo_rollingpasta.png",
+                photoPosition: "object-center"
+            },
+            {
+                id: "hanshin-set",
+                brand: "한신포차",
+                name: "한신국물닭발 + 주먹밥 콤보",
+                desc: "매콤한 국물닭발과 고소한 김가루 주먹밥으로 즐기는 포차 대표 메뉴",
+                originalPrice: 23000,
+                discountRate: 25,
+                eventPrice: 17250,
+                photo: "assets/images/brand_hanshin.jpg",
+                logo: "assets/logos/logo_hanshin.png",
+                photoPosition: "object-center"
+            },
+            {
+                id: "ballkatsu-set",
+                brand: "연돈볼카츠",
+                name: "한돈 수제 볼카츠 4입 박스",
+                desc: "국내산 한돈의 풍부한 육즙과 바삭한 식감을 담은 시그니처 4입 세트",
+                originalPrice: 14000,
+                discountRate: 30,
+                eventPrice: 9800,
+                photo: "assets/images/brand_ballkatsu.jpg",
+                logo: "assets/logos/logo_ballkatsu.png",
+                photoPosition: "object-top"
+            },
+            {
+                id: "paiksbeer-set",
+                brand: "백스비어",
+                name: "살얼음 생맥주 2잔 + 빽스치킨",
+                desc: "시원한 살얼음 생맥주와 바삭한 치킨 안주로 즐기는 가성비 세트",
+                originalPrice: 19500,
+                discountRate: 25,
+                eventPrice: 14600,
+                photo: "assets/images/brand_paiksbeer.jpg",
+                logo: "assets/logos/logo_paiksbeer.png",
+                photoPosition: "object-center"
+            }
+        ];
+
+        const cart = new Map();
+        let activeBrandFilter = "전체";
+
+        function formatWon(num) {
+            return `${num.toLocaleString("ko-KR")}원`;
+        }
+
+        function renderMenus() {
+            const grid = document.getElementById("event-menu-grid");
+            const visibleMenus = activeBrandFilter === "전체"
+                ? eventMenus
+                : eventMenus.filter((m) => m.brand === activeBrandFilter);
+
+            grid.innerHTML = visibleMenus.map((m) => {
+                const qty = cart.get(m.id) || 0;
+                return `
+                    <div class="menu-card group bg-white rounded-2xl overflow-hidden border border-gray-200/80 hover:border-brand/40 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+                        <div class="h-44 bg-gray-100 relative overflow-hidden border-b border-gray-100">
+                            <img src="${m.photo}" alt="${m.brand} ${m.name}" class="menu-photo w-full h-full object-cover ${m.photoPosition} transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/15"></div>
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-brand text-white text-xs font-black shadow-md">${m.discountRate}% OFF</span>
+                            ${qty > 0 ? `<span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-gray-900/90 text-white text-[11px] font-bold">담김 ${qty}</span>` : ""}
+                            <div class="absolute bottom-3 left-3 bg-white/95 backdrop-blur-sm px-2.5 py-1 rounded-lg shadow">
+                                <img src="${m.logo}" alt="${m.brand} 로고" class="h-6 w-auto object-contain">
+                            </div>
+                        </div>
+                        <div class="p-5 flex flex-col flex-grow">
+                            <span class="text-[11px] font-extrabold text-brand uppercase tracking-wider mb-1">${m.brand}</span>
+                            <h3 class="text-base sm:text-lg font-extrabold text-gray-900 mb-1.5 leading-snug">${m.name}</h3>
+                            <p class="text-xs text-gray-500 leading-relaxed mb-4 flex-grow">${m.desc}</p>
+                            <div class="flex items-end justify-between gap-3 pt-3 border-t border-gray-100">
+                                <div>
+                                    <p class="text-xs text-gray-400 line-through">${formatWon(m.originalPrice)}</p>
+                                    <p class="text-xl font-black text-brand">${formatWon(m.eventPrice)}</p>
+                                </div>
+                                <button type="button" data-add-id="${m.id}" class="add-cart-btn px-4 py-2.5 rounded-xl bg-brand text-white text-xs font-extrabold hover:bg-brand-hover transition-colors shadow-sm shadow-brand/25 shrink-0">
+                                    + 주문 담기
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        function renderCart() {
+            const container = document.getElementById("cart-items");
+            const couponChecked = document.getElementById("coupon-checkbox").checked;
+            const couponStatus = document.getElementById("coupon-status-text");
+            const submitBtn = document.getElementById("submit-order-btn");
+
+            let originalTotal = 0;
+            let eventTotal = 0;
+
+            if (cart.size === 0) {
+                container.innerHTML = `
+                    <div class="py-8 text-center rounded-xl bg-gray-50 border border-dashed border-gray-200">
+                        <p class="text-xs font-semibold text-gray-500">아직 담은 메뉴가 없습니다.</p>
+                        <p class="text-[11px] text-gray-400 mt-1">좌측에서 할인 메뉴를 담아보세요!</p>
+                    </div>
+                `;
+                submitBtn.disabled = true;
+            } else {
+                const rows = [];
+                cart.forEach((qty, id) => {
+                    const item = eventMenus.find((m) => m.id === id);
+                    if (!item) return;
+                    originalTotal += item.originalPrice * qty;
+                    eventTotal += item.eventPrice * qty;
+                    rows.push(`
+                        <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-gray-50 border border-gray-100">
+                            <div class="min-w-0">
+                                <p class="text-[11px] font-bold text-brand">${item.brand}</p>
+                                <p class="text-xs font-bold text-gray-900 truncate">${item.name}</p>
+                                <p class="text-xs font-extrabold text-gray-700 mt-0.5">${formatWon(item.eventPrice * qty)}</p>
+                            </div>
+                            <div class="flex items-center gap-1.5 shrink-0">
+                                <button type="button" data-qty-action="dec" data-id="${item.id}" class="w-6 h-6 rounded-md bg-white border border-gray-200 text-xs font-bold text-gray-700 hover:border-brand hover:text-brand" aria-label="수량 감소">-</button>
+                                <span class="w-5 text-center text-xs font-extrabold text-gray-900">${qty}</span>
+                                <button type="button" data-qty-action="inc" data-id="${item.id}" class="w-6 h-6 rounded-md bg-white border border-gray-200 text-xs font-bold text-gray-700 hover:border-brand hover:text-brand" aria-label="수량 증가">+</button>
+                            </div>
+                        </div>
+                    `);
+                });
+                container.innerHTML = rows.join("");
+                submitBtn.disabled = false;
+            }
+
+            const eventDiscount = originalTotal - eventTotal;
+            let couponDiscount = 0;
+            if (couponChecked && eventTotal >= 10000) {
+                couponDiscount = 2000;
+                couponStatus.textContent = "웰컴 쿠폰 2,000원 추가 할인이 적용되었습니다!";
+                couponStatus.className = "text-[11px] font-bold text-brand leading-relaxed";
+            } else if (couponChecked && eventTotal > 0) {
+                const remain = 10000 - eventTotal;
+                couponStatus.textContent = `${formatWon(remain)} 더 담으시면 웰컴 쿠폰 2,000원이 추가 할인됩니다.`;
+                couponStatus.className = "text-[11px] text-gray-600 leading-relaxed";
+            } else {
+                couponStatus.textContent = "이벤트 할인가 10,000원 이상 담으면 2,000원이 추가 할인됩니다.";
+                couponStatus.className = "text-[11px] text-gray-600 leading-relaxed";
+            }
+
+            const finalTotal = Math.max(eventTotal - couponDiscount, 0);
+            const totalSaved = originalTotal - finalTotal;
+
+            document.getElementById("summary-original").textContent = formatWon(originalTotal);
+            document.getElementById("summary-event-discount").textContent = `-${formatWon(eventDiscount)}`;
+            document.getElementById("summary-coupon-discount").textContent = `-${formatWon(couponDiscount)}`;
+            document.getElementById("summary-final").textContent = formatWon(finalTotal);
+            document.getElementById("summary-total-saved").textContent = `${formatWon(totalSaved)} 할인`;
+
+            return { originalTotal, eventDiscount, couponDiscount, finalTotal, totalSaved };
+        }
+
+        function updateCountdown() {
+            const el = document.getElementById("event-countdown");
+            if (!el) return;
+            const now = new Date();
+            const endOfDay = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 23, 59, 59);
+            const diffSec = Math.max(Math.floor((endOfDay - now) / 1000), 0);
+            const hrs = String(Math.floor(diffSec / 3600)).padStart(2, "0");
+            const mins = String(Math.floor((diffSec % 3600) / 60)).padStart(2, "0");
+            const secs = String(diffSec % 60).padStart(2, "0");
+            el.textContent = `${hrs}:${mins}:${secs}`;
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const menuBtn = document.getElementById("mobile-menu-btn");
+            const mobileMenu = document.getElementById("mobile-menu");
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener("click", () => {
+                    const isHidden = mobileMenu.classList.toggle("hidden");
+                    menuBtn.setAttribute("aria-expanded", String(!isHidden));
+                });
+            }
+
+            // 기본 추천 메뉴 1종 미리 담아 체험 진입 장벽 낮추기 (홍콩반점0410 세트 1개)
+            cart.set("hongkong-set", 1);
+            renderMenus();
+            renderCart();
+
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+
+            // 브랜드 필터 탭
+            const tabs = document.querySelectorAll(".event-tab");
+            tabs.forEach((tab) => {
+                tab.addEventListener("click", () => {
+                    activeBrandFilter = tab.dataset.brand;
+                    tabs.forEach((t) => {
+                        const active = t === tab;
+                        t.setAttribute("aria-pressed", String(active));
+                        t.className = active
+                            ? "event-tab px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-brand text-white shadow-md shadow-brand/25 transition-all"
+                            : "event-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-gray-600 border border-gray-200 hover:border-brand hover:text-brand transition-all";
+                    });
+                    renderMenus();
+                });
+            });
+
+            // 메뉴 담기 이벤트 위임
+            document.getElementById("event-menu-grid").addEventListener("click", (e) => {
+                const btn = e.target.closest(".add-cart-btn");
+                if (!btn) return;
+                const id = btn.dataset.addId;
+                cart.set(id, (cart.get(id) || 0) + 1);
+                renderMenus();
+                renderCart();
+            });
+
+            // 장바구니 수량 증감 이벤트 위임
+            document.getElementById("cart-items").addEventListener("click", (e) => {
+                const btn = e.target.closest("button[data-qty-action]");
+                if (!btn) return;
+                const id = btn.dataset.id;
+                const action = btn.dataset.qtyAction;
+                const cur = cart.get(id) || 0;
+                if (action === "inc") {
+                    cart.set(id, cur + 1);
+                } else if (action === "dec") {
+                    if (cur <= 1) cart.delete(id);
+                    else cart.set(id, cur - 1);
+                }
+                renderMenus();
+                renderCart();
+            });
+
+            // 비우기 버튼
+            document.getElementById("clear-cart-btn").addEventListener("click", () => {
+                cart.clear();
+                renderMenus();
+                renderCart();
+            });
+
+            // 쿠폰 체크박스 & 복사·적용 버튼
+            const couponCheckbox = document.getElementById("coupon-checkbox");
+            couponCheckbox.addEventListener("change", renderCart);
+
+            const copyApplyBtn = document.getElementById("copy-apply-coupon-btn");
+            copyApplyBtn.addEventListener("click", () => {
+                couponCheckbox.checked = true;
+                renderCart();
+                if (navigator.clipboard) {
+                    navigator.clipboard.writeText("THEBORN2026").catch(() => {});
+                }
+                copyApplyBtn.textContent = "복사·적용 완료 ✓";
+                setTimeout(() => {
+                    copyApplyBtn.textContent = "적용됨 ✓";
+                }, 1800);
+            });
+
+            // 연락처 하이픈 포맷팅
+            const phoneInput = document.getElementById("order-phone");
+            phoneInput.addEventListener("input", (e) => {
+                const digits = e.target.value.replace(/\D/g, "").slice(0, 11);
+                if (digits.length < 4) e.target.value = digits;
+                else if (digits.length < 8) e.target.value = `${digits.slice(0, 3)}-${digits.slice(3)}`;
+                else e.target.value = `${digits.slice(0, 3)}-${digits.slice(3, 7)}-${digits.slice(7)}`;
+            });
+
+            // 가상 주문 완료 모달
+            const form = document.getElementById("event-order-form");
+            const receiptModal = document.getElementById("order-receipt-modal");
+            const receiptCloseBtn = document.getElementById("receipt-close-btn");
+
+            function closeReceiptModal() {
+                receiptModal.classList.add("hidden");
+            }
+
+            form.addEventListener("submit", (e) => {
+                e.preventDefault();
+                if (cart.size === 0) return;
+
+                const summary = renderCart();
+                const storeVal = document.getElementById("pickup-store").value;
+                const customerName = document.getElementById("order-name").value.trim() || "고객";
+                const orderNum = `TB-2026-${Math.floor(1000 + Math.random() * 9000)}`;
+
+                document.getElementById("receipt-order-number").textContent = `가상 주문번호 ${orderNum}`;
+                document.getElementById("receipt-customer").textContent = customerName;
+                document.getElementById("receipt-store").textContent = storeVal;
+                document.getElementById("receipt-saved").textContent = `-${formatWon(summary.totalSaved)}`;
+                document.getElementById("receipt-final").textContent = formatWon(summary.finalTotal);
+
+                const listHtml = [];
+                cart.forEach((qty, id) => {
+                    const item = eventMenus.find((m) => m.id === id);
+                    if (!item) return;
+                    listHtml.push(`<li class="flex justify-between gap-2"><span>[${item.brand}] ${item.name} × ${qty}</span><span class="font-bold shrink-0">${formatWon(item.eventPrice * qty)}</span></li>`);
+                });
+                document.getElementById("receipt-items-list").innerHTML = listHtml.join("");
+
+                receiptModal.classList.remove("hidden");
+                form.reset();
+                cart.clear();
+                renderMenus();
+                renderCart();
+            });
+
+            receiptCloseBtn.addEventListener("click", closeReceiptModal);
+            receiptModal.addEventListener("click", (e) => {
+                if (e.target === receiptModal) closeReceiptModal();
+            });
+            document.addEventListener("keydown", (e) => {
+                if (e.key === "Escape" && !receiptModal.classList.contains("hidden")) closeReceiptModal();
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="빽다방, 홍콩반점0410, 역전우동0410, 롤링파스타, 한신포차, 연돈볼카츠, 백스비어 등 더본코리아의 대표 외식 브랜드를 소개합니다.">
+    <title>THEBORN KOREA - 대표 브랜드</title>
+    <link rel="icon" type="image/png" href="assets/logos/theborn_favicon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            DEFAULT: '#e41e25',
+                            hover: '#c3171f',
+                            dark: '#9f1218',
+                            light: '#fef2f2',
+                            soft: '#fee2e2'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Pretendard', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'Roboto', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { scroll-behavior: smooth; }
+        .sub-hero {
+            background: linear-gradient(135deg, #ffffff 0%, #fef2f2 55%, #ffffff 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .brand-card:hover .brand-photo {
+            transform: scale(1.06);
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html, body { scroll-behavior: auto; }
+            .brand-card:hover .brand-photo { transform: none; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased overflow-x-hidden">
+
+    <!-- Header -->
+    <header class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-200/80 shadow-sm">
+        <div class="h-1 w-full bg-brand"></div>
+        <div class="max-w-7xl mx-auto px-6 h-[76px] flex items-center justify-between">
+            <a href="theborn_korea_rebranding.html" class="flex items-center">
+                <img src="assets/logos/theborn_logo.png" alt="더본코리아 THEBORN KOREA" class="h-8 md:h-9 w-auto object-contain">
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-gray-600" aria-label="주요 메뉴">
+                <a href="theborn_korea_rebranding.html" class="hover:text-brand transition-colors py-1">홈</a>
+                <a href="theborn_history.html" class="hover:text-brand transition-colors py-1">발자취</a>
+                <a href="theborn_brands.html" class="text-brand font-extrabold relative py-1 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:bg-brand after:rounded-full" aria-current="page">대표 브랜드</a>
+                <a href="theborn_store.html" class="hover:text-brand transition-colors py-1">매장찾기</a>
+                <a href="theborn_event.html" class="hover:text-brand transition-colors py-1 inline-flex items-center gap-1.5">이벤트<span class="px-1.5 py-0.5 text-[10px] font-extrabold bg-brand text-white rounded-full leading-none">HOT</span></a>
+            </nav>
+            <div class="flex items-center gap-3">
+                <a href="theborn_inquiry.html" class="bg-brand text-white px-5 py-2.5 rounded-full text-sm font-bold hover:bg-brand-hover transition-all shadow-md shadow-brand/25">
+                    창업 문의
+                </a>
+                <button id="mobile-menu-btn" type="button" class="md:hidden p-2 rounded-lg text-gray-700 hover:bg-brand-light hover:text-brand transition-colors" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobile-menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 shadow-lg">
+            <nav class="px-6 py-4 space-y-1.5 text-sm font-semibold" aria-label="모바일 메뉴">
+                <a href="theborn_korea_rebranding.html" class="block px-4 py-2.5 rounded-xl text-gray-700 hover:bg-gray-50 hover:text-brand transition-colors">홈</a>
+                <a href="theborn_history.html" class="block px-4 py-2.5 rounded-xl text-gray-700 hover:bg-gray-50 hover:text-brand transition-colors">발자취</a>
+                <a href="theborn_brands.html" class="block px-4 py-2.5 rounded-xl bg-brand-light text-brand font-bold">대표 브랜드</a>
+                <a href="theborn_store.html" class="block px-4 py-2.5 rounded-xl text-gray-700 hover:bg-gray-50 hover:text-brand transition-colors">매장찾기</a>
+                <a href="theborn_event.html" class="block px-4 py-2.5 rounded-xl text-brand hover:bg-brand-light transition-colors font-bold">할인 주문 이벤트 (HOT)</a>
+                <a href="theborn_inquiry.html" class="block px-4 py-2.5 rounded-xl text-brand hover:bg-brand-light transition-colors font-bold">창업 문의</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sub Hero Section -->
+    <section class="sub-hero pt-36 pb-20 flex items-center justify-center border-b border-red-100">
+        <div class="absolute -top-20 right-10 w-80 h-80 bg-brand/10 blur-3xl rounded-full pointer-events-none"></div>
+        <div class="absolute -bottom-20 left-10 w-80 h-80 bg-brand/10 blur-3xl rounded-full pointer-events-none"></div>
+        <img src="assets/vector/hero_wave_ribbon.svg" alt="" aria-hidden="true" class="absolute bottom-0 inset-x-0 w-full h-24 md:h-32 object-cover pointer-events-none select-none z-0">
+
+        <div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand/10 border border-brand/20 text-brand font-bold tracking-wider text-xs mb-5 uppercase">
+                Our Brands
+            </span>
+            <h1 class="text-4xl md:text-5xl font-black text-gray-900 leading-tight mb-6 tracking-tight">
+                더본코리아 <span class="text-brand">대표 브랜드</span>
+            </h1>
+            <p class="text-lg text-gray-600 font-normal leading-relaxed max-w-2xl mx-auto">
+                백종원 대표의 수많은 메뉴 개발 경험과 노하우를 바탕으로, 모든 고객이 부담 없는 가격에 푸짐하고 기분 좋은 한 끼 식사를 마칠 수 있도록 최선의 노력을 다하고 있습니다.
+            </p>
+        </div>
+    </section>
+
+    <!-- Brands Grid Section -->
+    <section class="py-16 max-w-7xl mx-auto px-6">
+        <!-- 업종별 필터 탭 -->
+        <div id="brand-filter-bar" class="flex flex-wrap justify-center gap-2.5 mb-12" role="tablist" aria-label="브랜드 카테고리 필터">
+            <button type="button" data-filter="전체" class="filter-tab px-5 py-2.5 rounded-full text-sm font-bold bg-brand text-white shadow-md shadow-brand/25 transition-all" aria-pressed="true">전체 (7)</button>
+            <button type="button" data-filter="커피·음료" class="filter-tab px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-gray-600 border border-gray-200 hover:border-brand hover:text-brand transition-all" aria-pressed="false">커피·음료</button>
+            <button type="button" data-filter="중식·면" class="filter-tab px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-gray-600 border border-gray-200 hover:border-brand hover:text-brand transition-all" aria-pressed="false">중식·면</button>
+            <button type="button" data-filter="양식" class="filter-tab px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-gray-600 border border-gray-200 hover:border-brand hover:text-brand transition-all" aria-pressed="false">양식</button>
+            <button type="button" data-filter="한식·주점" class="filter-tab px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-gray-600 border border-gray-200 hover:border-brand hover:text-brand transition-all" aria-pressed="false">한식·주점</button>
+            <button type="button" data-filter="스낵" class="filter-tab px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-gray-600 border border-gray-200 hover:border-brand hover:text-brand transition-all" aria-pressed="false">스낵</button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Brand 1: 빽다방 -->
+            <div class="brand-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-gray-200/80 hover:border-brand/40 transition-all duration-300 flex flex-col" data-category="커피·음료" data-brand="빽다방">
+                <div class="h-52 bg-gray-100 border-b border-gray-100 relative overflow-hidden">
+                    <img src="assets/images/brand_paikdabang.jpg" alt="빽다방 대표 음료" class="brand-photo w-full h-full object-cover transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/15"></div>
+                    <span class="absolute top-3.5 left-3.5 text-[11px] font-bold text-white bg-brand px-2.5 py-1 rounded-full shadow-sm">커피·음료</span>
+                    <div class="absolute bottom-3.5 left-3.5 bg-white/95 backdrop-blur-sm px-3 py-1.5 rounded-xl shadow-md border border-gray-100">
+                        <img src="assets/logos/logo_paikdabang.png" alt="빽다방 로고" class="h-7 w-auto object-contain">
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex items-center justify-between mb-2">
+                        <h2 class="text-2xl font-bold text-gray-900">빽다방</h2>
+                        <button type="button" class="brand-detail-btn text-xs font-bold text-brand hover:underline" data-brand="빽다방">상세 보기 +</button>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-6 flex-grow leading-relaxed">합리적인 가격과 놀라운 퀄리티, 언제 어디서나 편안하게 즐길 수 있는 든든한 대용량 커피 전문점.</p>
+                    <div class="flex gap-2">
+                        <a href="theborn_store.html?brand=%EB%B9%BD%EB%8B%A4%EB%B0%A9" class="flex-1 text-center py-2.5 bg-gray-100 text-gray-700 rounded-lg text-sm font-bold hover:bg-gray-200 transition">매장 찾기</a>
+                        <a href="theborn_inquiry.html?brand=%EB%B9%BD%EB%8B%A4%EB%B0%A9" class="flex-1 text-center py-2.5 bg-brand text-white rounded-lg text-sm font-bold hover:bg-brand-hover transition shadow-sm shadow-brand/20">창업 상담</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Brand 2: 홍콩반점0410 -->
+            <div class="brand-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-gray-200/80 hover:border-brand/40 transition-all duration-300 flex flex-col" data-category="중식·면" data-brand="홍콩반점0410">
+                <div class="h-52 bg-gray-100 border-b border-gray-100 relative overflow-hidden">
+                    <img src="assets/images/brand_hongkong.jpg" alt="홍콩반점0410 대표 중식 요리" class="brand-photo w-full h-full object-cover transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/15"></div>
+                    <span class="absolute top-3.5 left-3.5 text-[11px] font-bold text-white bg-brand px-2.5 py-1 rounded-full shadow-sm">중식·면</span>
+                    <div class="absolute bottom-3.5 left-3.5 bg-white/95 backdrop-blur-sm px-3 py-1.5 rounded-xl shadow-md border border-gray-100">
+                        <img src="assets/logos/logo_hongkong.png" alt="홍콩반점0410 로고" class="h-7 w-auto object-contain">
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex items-center justify-between mb-2">
+                        <h2 class="text-2xl font-bold text-gray-900">홍콩반점0410</h2>
+                        <button type="button" class="brand-detail-btn text-xs font-bold text-brand hover:underline" data-brand="홍콩반점0410">상세 보기 +</button>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-6 flex-grow leading-relaxed">짬뽕의 절대강자! 불향 가득한 짬뽕과 쫄깃한 탕수육으로 전국민의 입맛을 사로잡은 중식 브랜드.</p>
+                    <div class="flex gap-2">
+                        <a href="theborn_store.html?brand=%ED%99%8D%EC%BD%A9%EB%B0%98%EC%A0%900410" class="flex-1 text-center py-2.5 bg-gray-100 text-gray-700 rounded-lg text-sm font-bold hover:bg-gray-200 transition">매장 찾기</a>
+                        <a href="theborn_inquiry.html?brand=%ED%99%8D%EC%BD%A9%EB%B0%98%EC%A0%900410" class="flex-1 text-center py-2.5 bg-brand text-white rounded-lg text-sm font-bold hover:bg-brand-hover transition shadow-sm shadow-brand/20">창업 상담</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Brand 3: 역전우동0410 -->
+            <div class="brand-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-gray-200/80 hover:border-brand/40 transition-all duration-300 flex flex-col" data-category="중식·면" data-brand="역전우동0410">
+                <div class="h-52 bg-gray-100 border-b border-gray-100 relative overflow-hidden">
+                    <img src="assets/images/brand_udon.jpg" alt="역전우동0410 대표 우동 메뉴" class="brand-photo w-full h-full object-cover transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/15"></div>
+                    <span class="absolute top-3.5 left-3.5 text-[11px] font-bold text-white bg-brand px-2.5 py-1 rounded-full shadow-sm">중식·면</span>
+                    <div class="absolute bottom-3.5 left-3.5 bg-white/95 backdrop-blur-sm px-3 py-1.5 rounded-xl shadow-md border border-gray-100">
+                        <img src="assets/logos/logo_udon.png" alt="역전우동0410 로고" class="h-7 w-auto object-contain">
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex items-center justify-between mb-2">
+                        <h2 class="text-2xl font-bold text-gray-900">역전우동0410</h2>
+                        <button type="button" class="brand-detail-btn text-xs font-bold text-brand hover:underline" data-brand="역전우동0410">상세 보기 +</button>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-6 flex-grow leading-relaxed">진한 가쓰오 국물과 쫄깃한 면발. 옛 기차역 앞의 따뜻한 추억을 담아 누구나 부담 없이 즐기는 우동.</p>
+                    <div class="flex gap-2">
+                        <a href="theborn_store.html?brand=%EC%97%AD%EC%A0%84%EC%9A%B0%EB%8F%990410" class="flex-1 text-center py-2.5 bg-gray-100 text-gray-700 rounded-lg text-sm font-bold hover:bg-gray-200 transition">매장 찾기</a>
+                        <a href="theborn_inquiry.html?brand=%EC%97%AD%EC%A0%84%EC%9A%B0%EB%8F%990410" class="flex-1 text-center py-2.5 bg-brand text-white rounded-lg text-sm font-bold hover:bg-brand-hover transition shadow-sm shadow-brand/20">창업 상담</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Brand 4: 롤링파스타 -->
+            <div class="brand-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-gray-200/80 hover:border-brand/40 transition-all duration-300 flex flex-col" data-category="양식" data-brand="롤링파스타">
+                <div class="h-52 bg-gray-100 border-b border-gray-100 relative overflow-hidden">
+                    <img src="assets/images/brand_rollingpasta.jpg" alt="롤링파스타 대표 파스타" class="brand-photo w-full h-full object-cover transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/15"></div>
+                    <span class="absolute top-3.5 left-3.5 text-[11px] font-bold text-white bg-brand px-2.5 py-1 rounded-full shadow-sm">양식</span>
+                    <div class="absolute bottom-3.5 left-3.5 bg-white/95 backdrop-blur-sm px-3 py-1.5 rounded-xl shadow-md border border-gray-100">
+                        <img src="assets/logos/logo_rollingpasta.png" alt="롤링파스타 로고" class="h-7 w-auto object-contain">
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex items-center justify-between mb-2">
+                        <h2 class="text-2xl font-bold text-gray-900">롤링파스타</h2>
+                        <button type="button" class="brand-detail-btn text-xs font-bold text-brand hover:underline" data-brand="롤링파스타">상세 보기 +</button>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-6 flex-grow leading-relaxed">파스타의 새로운 기준. 최상의 식재료로 이탈리안 요리를 누구나 가볍게 즐길 수 있는 캐주얼 다이닝 공간.</p>
+                    <div class="flex gap-2">
+                        <a href="theborn_store.html?brand=%EB%A1%A4%EB%A7%81%ED%8C%8C%EC%8A%A4%ED%83%80" class="flex-1 text-center py-2.5 bg-gray-100 text-gray-700 rounded-lg text-sm font-bold hover:bg-gray-200 transition">매장 찾기</a>
+                        <a href="theborn_inquiry.html?brand=%EB%A1%A4%EB%A7%81%ED%8C%8C%EC%8A%A4%ED%83%80" class="flex-1 text-center py-2.5 bg-brand text-white rounded-lg text-sm font-bold hover:bg-brand-hover transition shadow-sm shadow-brand/20">창업 상담</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Brand 5: 한신포차 -->
+            <div class="brand-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-gray-200/80 hover:border-brand/40 transition-all duration-300 flex flex-col" data-category="한식·주점" data-brand="한신포차">
+                <div class="h-52 bg-gray-100 border-b border-gray-100 relative overflow-hidden">
+                    <img src="assets/images/brand_hanshin.jpg" alt="한신포차 대표 한신닭발" class="brand-photo w-full h-full object-cover transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/15"></div>
+                    <span class="absolute top-3.5 left-3.5 text-[11px] font-bold text-white bg-brand px-2.5 py-1 rounded-full shadow-sm">한식·주점</span>
+                    <div class="absolute bottom-3.5 left-3.5 bg-white/95 backdrop-blur-sm px-3 py-1.5 rounded-xl shadow-md border border-gray-100">
+                        <img src="assets/logos/logo_hanshin.png" alt="한신포차 로고" class="h-7 w-auto object-contain">
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex items-center justify-between mb-2">
+                        <h2 class="text-2xl font-bold text-gray-900">한신포차</h2>
+                        <button type="button" class="brand-detail-btn text-xs font-bold text-brand hover:underline" data-brand="한신포차">상세 보기 +</button>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-6 flex-grow leading-relaxed">국물닭발의 신화! 사람 냄새 나는 정겨운 실내 포장마차에서 즐기는 잊을 수 없는 매운맛.</p>
+                    <div class="flex gap-2">
+                        <a href="theborn_store.html?brand=%ED%95%9C%EC%8B%A0%ED%8F%AC%EC%B0%A8" class="flex-1 text-center py-2.5 bg-gray-100 text-gray-700 rounded-lg text-sm font-bold hover:bg-gray-200 transition">매장 찾기</a>
+                        <a href="theborn_inquiry.html?brand=%ED%95%9C%EC%8B%A0%ED%8F%AC%EC%B0%A8" class="flex-1 text-center py-2.5 bg-brand text-white rounded-lg text-sm font-bold hover:bg-brand-hover transition shadow-sm shadow-brand/20">창업 상담</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Brand 6: 연돈볼카츠 -->
+            <div class="brand-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-gray-200/80 hover:border-brand/40 transition-all duration-300 flex flex-col" data-category="스낵" data-brand="연돈볼카츠">
+                <div class="h-52 bg-gray-100 border-b border-gray-100 relative overflow-hidden">
+                    <img src="assets/images/brand_ballkatsu.jpg" alt="연돈볼카츠 대표 볼카츠" class="brand-photo w-full h-full object-cover object-top transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/15"></div>
+                    <span class="absolute top-3.5 left-3.5 text-[11px] font-bold text-white bg-brand px-2.5 py-1 rounded-full shadow-sm">스낵</span>
+                    <div class="absolute bottom-3.5 left-3.5 bg-white/95 backdrop-blur-sm px-3 py-1.5 rounded-xl shadow-md border border-gray-100">
+                        <img src="assets/logos/logo_ballkatsu.png" alt="연돈볼카츠 로고" class="h-7 w-auto object-contain">
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex items-center justify-between mb-2">
+                        <h2 class="text-2xl font-bold text-gray-900">연돈볼카츠</h2>
+                        <button type="button" class="brand-detail-btn text-xs font-bold text-brand hover:underline" data-brand="연돈볼카츠">상세 보기 +</button>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-6 flex-grow leading-relaxed">우리 돼지 한돈으로 만든 육즙 가득한 프리미엄 수제 볼카츠. 바삭함과 촉촉함의 완벽한 조화.</p>
+                    <div class="flex gap-2">
+                        <a href="theborn_store.html?brand=%EC%97%B0%EB%8F%88%EB%B3%BC%EC%B9%B4%EC%B8%A0" class="flex-1 text-center py-2.5 bg-gray-100 text-gray-700 rounded-lg text-sm font-bold hover:bg-gray-200 transition">매장 찾기</a>
+                        <a href="theborn_inquiry.html?brand=%EC%97%B0%EB%8F%88%EB%B3%BC%EC%B9%B4%EC%B8%A0" class="flex-1 text-center py-2.5 bg-brand text-white rounded-lg text-sm font-bold hover:bg-brand-hover transition shadow-sm shadow-brand/20">창업 상담</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Brand 7: 백스비어 -->
+            <div class="brand-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-gray-200/80 hover:border-brand/40 transition-all duration-300 flex flex-col" data-category="한식·주점" data-brand="백스비어">
+                <div class="h-52 bg-gray-100 border-b border-gray-100 relative overflow-hidden">
+                    <img src="assets/images/brand_paiksbeer.jpg" alt="백스비어 매장 및 생맥주" class="brand-photo w-full h-full object-cover transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/15"></div>
+                    <span class="absolute top-3.5 left-3.5 text-[11px] font-bold text-white bg-brand px-2.5 py-1 rounded-full shadow-sm">한식·주점</span>
+                    <div class="absolute bottom-3.5 left-3.5 bg-white/95 backdrop-blur-sm px-3 py-1.5 rounded-xl shadow-md border border-gray-100">
+                        <img src="assets/logos/logo_paiksbeer.png" alt="백스비어 로고" class="h-8 w-auto object-contain">
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex items-center justify-between mb-2">
+                        <h2 class="text-2xl font-bold text-gray-900">백스비어</h2>
+                        <button type="button" class="brand-detail-btn text-xs font-bold text-brand hover:underline" data-brand="백스비어">상세 보기 +</button>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-6 flex-grow leading-relaxed">시원한 살얼음 생맥주와 가성비 넘치는 맛있는 안주! 지인들과 함께 즐거움이 가득한 맥주 전문점.</p>
+                    <div class="flex gap-2">
+                        <a href="theborn_store.html?brand=%EB%B0%B1%EC%8A%A4%EB%B9%84%EC%96%B4" class="flex-1 text-center py-2.5 bg-gray-100 text-gray-700 rounded-lg text-sm font-bold hover:bg-gray-200 transition">매장 찾기</a>
+                        <a href="theborn_inquiry.html?brand=%EB%B0%B1%EC%8A%A4%EB%B9%84%EC%96%B4" class="flex-1 text-center py-2.5 bg-brand text-white rounded-lg text-sm font-bold hover:bg-brand-hover transition shadow-sm shadow-brand/20">창업 상담</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 브랜드 상세 모달 -->
+    <div id="brand-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-gray-900/50 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-brand-title">
+        <div class="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-red-100">
+            <div class="h-44 relative bg-gray-100 overflow-hidden">
+                <img id="modal-brand-photo" src="" alt="" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/55 via-black/15 to-transparent"></div>
+                <button id="modal-close-btn" type="button" class="absolute top-3.5 right-3.5 p-2 rounded-full bg-white/90 text-gray-700 hover:text-brand hover:bg-white transition-colors shadow-sm" aria-label="모달 닫기">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+                <div class="absolute bottom-3.5 left-5 bg-white/95 backdrop-blur-sm px-3 py-1.5 rounded-xl shadow-md">
+                    <img id="modal-brand-logo" src="" alt="" class="h-7 w-auto object-contain">
+                </div>
+            </div>
+            <div class="p-7 md:p-8">
+                <div class="mb-4">
+                    <span id="modal-brand-category" class="inline-block px-3 py-1 rounded-full bg-brand-light text-brand text-xs font-bold mb-2"></span>
+                    <h3 id="modal-brand-title" class="text-2xl font-black text-gray-900"></h3>
+                </div>
+                <p id="modal-brand-story" class="text-sm text-gray-600 leading-relaxed mb-5"></p>
+                <div class="bg-gray-50 rounded-2xl p-4 border border-gray-100 mb-6">
+                    <p class="text-xs font-bold text-gray-500 uppercase tracking-wider mb-2.5">Signature Menu</p>
+                    <div id="modal-brand-menus" class="flex flex-wrap gap-2"></div>
+                </div>
+                <div class="flex gap-3">
+                    <a id="modal-store-link" href="theborn_store.html" class="flex-1 text-center py-3 bg-gray-100 text-gray-800 rounded-xl text-sm font-bold hover:bg-gray-200 transition">해당 브랜드 매장 찾기</a>
+                    <a id="modal-inquiry-link" href="theborn_inquiry.html" class="flex-1 text-center py-3 bg-brand text-white rounded-xl text-sm font-bold hover:bg-brand-hover transition shadow-md shadow-brand/25">창업 상담 신청</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 text-gray-600 py-16 border-t-4 border-brand mt-10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-12">
+                <div class="md:col-span-2">
+                    <img src="assets/logos/theborn_logo.png" alt="더본코리아 THEBORN KOREA" class="h-8 w-auto object-contain mb-4">
+                    <p class="text-sm text-gray-500 mb-6 max-w-md leading-relaxed">
+                        (주)더본코리아 | 대표이사: 백종원 | 사업자등록번호: 211-86-00870<br>
+                        서울특별시 강남구 봉은사로 1길 39, 5~6층(논현동, 유성빌딩)
+                    </p>
+                    <p class="text-sm font-bold text-gray-900 mb-1.5">
+                        <span class="inline-block text-xs font-extrabold text-brand bg-brand-light px-2 py-0.5 rounded mr-2">본사 및 가맹상담</span>02-549-3864
+                    </p>
+                    <p class="text-sm font-bold text-gray-900">
+                        <span class="inline-block text-xs font-extrabold text-brand bg-brand-light px-2 py-0.5 rounded mr-2">고객센터</span>1544-2360
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-gray-900 font-bold mb-4">바로가기</h3>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="theborn_korea_rebranding.html" class="hover:text-brand transition-colors">홈</a></li>
+                        <li><a href="theborn_history.html" class="hover:text-brand transition-colors">더본코리아 발자취</a></li>
+                        <li><a href="theborn_brands.html" class="text-brand font-bold">대표 브랜드 소개</a></li>
+                        <li><a href="theborn_store.html" class="hover:text-brand transition-colors">전국 매장찾기</a></li>
+                        <li><a href="theborn_event.html" class="hover:text-brand transition-colors">할인 주문 이벤트</a></li>
+                        <li><a href="theborn_inquiry.html" class="hover:text-brand transition-colors">창업 문의</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 pt-8 text-xs text-gray-500 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+                <p>© THEBORN KOREA INC. ALL RIGHTS RESERVED.</p>
+                <p class="text-brand font-semibold">Global Food Service Leader</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const brandDetails = {
+            "빽다방": {
+                category: "커피·음료",
+                photo: "assets/images/brand_paikdabang.jpg",
+                logo: "assets/logos/logo_paikdabang.png",
+                story: "2006년 원조벅스에서 출발해 합리적인 가격과 넉넉한 용량, 검증된 원두 퀄리티로 대한민국 대표 가성비 커피 문화를 선도하고 있습니다.",
+                menus: ["앗!메리카노", "원조커피", "사라다빵", "달콤아이스티"]
+            },
+            "홍콩반점0410": {
+                category: "중식·면",
+                photo: "assets/images/brand_hongkong.jpg",
+                logo: "assets/logos/logo_hongkong.png",
+                story: "고추기름과 신선한 채소를 센 불에 볶아낸 깊은 불향의 짬뽕과 바삭하고 쫄깃한 탕수육으로 오랜 시간 사랑받는 중식 전문 브랜드입니다.",
+                menus: ["짬뽕", "짜장면", "탕수육", "쟁반짜장"]
+            },
+            "역전우동0410": {
+                category: "중식·면",
+                photo: "assets/images/brand_udon.jpg",
+                logo: "assets/logos/logo_udon.png",
+                story: "진하게 우려낸 가쓰오 육수와 탱글탱글한 우동 면발, 든든한 덮밥 메뉴를 합리적인 가격으로 빠르게 제공하는 간편 우동·덮밥 전문점입니다.",
+                menus: ["옛날우동", "소불고기김치덮밥", "명란미니덮밥", "모둠어묵우동"]
+            },
+            "롤링파스타": {
+                category: "양식",
+                photo: "assets/images/brand_rollingpasta.jpg",
+                logo: "assets/logos/logo_rollingpasta.png",
+                story: "부담 없는 가격으로 수준 높은 이탈리안 파스타와 도리아, 샐러드를 즐길 수 있도록 메뉴 구성과 동선을 최적화한 캐주얼 다이닝 브랜드입니다.",
+                menus: ["매운우삼겹토마토파스타", "까르보나라", "바질페스토크림파스타", "고르곤졸라피자"]
+            },
+            "한신포차": {
+                category: "한식·주점",
+                photo: "assets/images/brand_hanshin.jpg",
+                logo: "assets/logos/logo_hanshin.png",
+                story: "1998년 논현동에서 시작된 원조 실내 포장마차로, 시그니처 한신닭발과 옛날통닭 등 정겨운 분위기 속 깊은 맛을 선보입니다.",
+                menus: ["한신닭발", "옛날통닭", "국물떡볶이", "오돌뼈"]
+            },
+            "연돈볼카츠": {
+                category: "스낵",
+                photo: "assets/images/brand_ballkatsu.jpg",
+                logo: "assets/logos/logo_ballkatsu.png",
+                story: "신선한 우리 돼지 한돈 다짐육에 특제 반죽을 더해 겉은 바삭하고 속은 육즙으로 가득한 프리미엄 수제 볼카츠 전문 브랜드입니다.",
+                menus: ["볼카츠", "치즈볼카츠", "볼카츠버거", "뚜껑열린치킨도시락"]
+            },
+            "백스비어": {
+                category: "한식·주점",
+                photo: "assets/images/brand_paiksbeer.jpg",
+                logo: "assets/logos/logo_paiksbeer.png",
+                story: "영하 숙성 살얼음 생맥주와 누구나 부담 없이 곁들일 수 있는 다채로운 가성비 안주로 퇴근길과 모임에 즐거움을 더합니다.",
+                menus: ["살얼음생맥주", "빽스치킨", "바삭먹태", "매콤떡볶이"]
+            }
+        };
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const menuBtn = document.getElementById("mobile-menu-btn");
+            const mobileMenu = document.getElementById("mobile-menu");
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener("click", () => {
+                    const isHidden = mobileMenu.classList.toggle("hidden");
+                    menuBtn.setAttribute("aria-expanded", String(!isHidden));
+                });
+            }
+
+            // 카테고리 필터링
+            const tabs = document.querySelectorAll(".filter-tab");
+            const cards = document.querySelectorAll(".brand-card");
+            tabs.forEach((tab) => {
+                tab.addEventListener("click", () => {
+                    const selected = tab.dataset.filter;
+                    tabs.forEach((t) => {
+                        const active = t === tab;
+                        t.setAttribute("aria-pressed", String(active));
+                        t.className = active
+                            ? "filter-tab px-5 py-2.5 rounded-full text-sm font-bold bg-brand text-white shadow-md shadow-brand/25 transition-all"
+                            : "filter-tab px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-gray-600 border border-gray-200 hover:border-brand hover:text-brand transition-all";
+                    });
+                    cards.forEach((card) => {
+                        const match = selected === "전체" || card.dataset.category === selected;
+                        card.classList.toggle("hidden", !match);
+                    });
+                });
+            });
+
+            // 브랜드 상세 모달
+            const modal = document.getElementById("brand-modal");
+            const closeBtn = document.getElementById("modal-close-btn");
+            const modalPhoto = document.getElementById("modal-brand-photo");
+            const modalLogo = document.getElementById("modal-brand-logo");
+            const modalCategory = document.getElementById("modal-brand-category");
+            const modalTitle = document.getElementById("modal-brand-title");
+            const modalStory = document.getElementById("modal-brand-story");
+            const modalMenus = document.getElementById("modal-brand-menus");
+            const modalStoreLink = document.getElementById("modal-store-link");
+            const modalInquiryLink = document.getElementById("modal-inquiry-link");
+
+            function closeModal() {
+                modal.classList.add("hidden");
+            }
+
+            document.querySelectorAll(".brand-detail-btn").forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    const brandName = btn.dataset.brand;
+                    const info = brandDetails[brandName];
+                    if (!info) return;
+
+                    if (modalPhoto) {
+                        modalPhoto.src = info.photo;
+                        modalPhoto.alt = `${brandName} 대표 이미지`;
+                    }
+                    if (modalLogo) {
+                        modalLogo.src = info.logo;
+                        modalLogo.alt = `${brandName} 로고`;
+                    }
+                    modalCategory.textContent = info.category;
+                    modalTitle.textContent = brandName;
+                    modalStory.textContent = info.story;
+                    modalMenus.innerHTML = info.menus
+                        .map((m) => `<span class="px-3 py-1 rounded-full bg-white border border-red-200 text-xs font-semibold text-gray-800">${m}</span>`)
+                        .join("");
+
+                    const encoded = encodeURIComponent(brandName);
+                    modalStoreLink.href = `theborn_store.html?brand=${encoded}`;
+                    modalInquiryLink.href = `theborn_inquiry.html?brand=${encoded}`;
+                    modal.classList.remove("hidden");
+                });
+            });
+
+            closeBtn.addEventListener("click", closeModal);
+            modal.addEventListener("click", (e) => {
+                if (e.target === modal) closeModal();
+            });
+            document.addEventListener("keydown", (e) => {
+                if (e.key === "Escape" && !modal.classList.contains("hidden")) closeModal();
+            });
+        });
+    </script>
+</body>
+</html>
